@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28",
- "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com",
+ "updated": "2026-11-29",
+ "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com",
  "events": [
   {
    "n": "DerpyCon 2026",
@@ -143,6 +143,15 @@
    "k": 1
   },
   {
+   "n": "INDIE Live Expo Winter 2026",
+   "c": "Online",
+   "s": "2026-12-01",
+   "e": "2026-12-01",
+   "u": "https://indie.live-expo.games/en/27421/",
+   "src": "official announcement",
+   "o": 1
+  },
+  {
    "n": "CCXP 2026",
    "c": "São Paulo, Brazil",
    "s": "2026-12-03",
@@ -167,6 +176,14 @@
    "src": "thepopverse.com"
   },
   {
+   "n": "Anime x Game Festival 2026",
+   "c": "Goyang-si, South Korea",
+   "s": "2026-12-04",
+   "e": "2026-12-06",
+   "u": "https://fancons.com/events/info/28428/anime-x-game-festival-2026",
+   "src": "fancons.com"
+  },
+  {
    "n": "G-EIGHT Game Show 2026",
    "c": "Taipei, Taiwan",
    "s": "2026-12-04",
@@ -189,6 +206,22 @@
    "e": "2026-12-06",
    "u": "https://conventiongrid.com/shows/pax-unplugged/2026/philadelphia/",
    "src": "conventiongrid.com"
+  },
+  {
+   "n": "Singapore Comic Con 2026",
+   "c": "Singapore",
+   "s": "2026-12-04",
+   "e": "2026-12-06",
+   "u": "https://fancons.com/events/info/29109/singapore-comic-con-2026",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Mid America Comic Con 2026",
+   "c": "Louisville, KY",
+   "s": "2026-12-05",
+   "e": "2026-12-06",
+   "u": "https://fancons.com/events/info/29013/mid-america-comic-con-2026",
+   "src": "fancons.com"
   },
   {
    "n": "Vancouver Game Expo 2026",
@@ -233,6 +266,14 @@
    "src": "thepopverse.com"
   },
   {
+   "n": "Anime 405 2026",
+   "c": "Oklahoma City, OK",
+   "s": "2026-12-12",
+   "e": "2026-12-13",
+   "u": "https://fancons.com/events/info/29032/anime-405-2026",
+   "src": "fancons.com"
+  },
+  {
    "n": "Ocean City Comic Con 2026",
    "c": "Ocean City, MD",
    "s": "2026-12-12",
@@ -249,11 +290,44 @@
    "src": "fancons.com"
   },
   {
+   "n": "Comic Fiesta 2026",
+   "c": "Kuala Lumpur, Malaysia",
+   "s": "2026-12-19",
+   "e": "2026-12-20",
+   "u": "https://fancons.com/events/info/28301/comic-fiesta-2026",
+   "src": "fancons.com"
+  },
+  {
    "n": "Nori Kon 2026",
    "c": "Minneapolis, MN",
    "s": "2026-12-19",
    "e": "2026-12-20",
    "u": "https://fancons.com/events/info/28618/nori-kon-2026",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Winter Gaming Festival 2026",
+   "c": "Heraklion, Greece",
+   "s": "2026-12-19",
+   "e": "2026-12-20",
+   "u": "https://fancons.com/events/info/29229/winter-gaming-festival-2026",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Awesome Games Done Quick 2027",
+   "c": "Online · charity speedrun marathon",
+   "s": "2027-01-03",
+   "e": "2027-01-10",
+   "u": "https://gamesdonequick.com/",
+   "src": "official announcement",
+   "o": 1
+  },
+  {
+   "n": "Anime Los Angeles 2027",
+   "c": "Long Beach, CA",
+   "s": "2027-01-07",
+   "e": "2027-01-10",
+   "u": "https://fancons.com/events/info/28357/anime-los-angeles-2027",
    "src": "fancons.com"
   },
   {
@@ -265,12 +339,20 @@
    "src": "conventiongrid.com"
   },
   {
-   "n": "Animate! Raleigh 2027",
+   "n": "Fan Expo New Orleans 2027",
+   "c": "New Orleans, LA",
+   "s": "2027-01-08",
+   "e": "2027-01-10",
+   "u": "https://fancons.com/events/info/28332/fan-expo-new-orleans-2027",
+   "src": "fancons.com"
+  },
+  {
+   "n": "GalaxyCon Raleigh Winter Edition 2027",
    "c": "Raleigh, NC",
    "s": "2027-01-08",
    "e": "2027-01-10",
-   "u": "https://www.thepopverse.com/comic-conventions-cons-con-near-me-nycc-san-diego-anime-tickets",
-   "src": "thepopverse.com"
+   "u": "https://fancons.com/events/info/29154/galaxycon-raleigh-winter-edition-2027",
+   "src": "fancons.com"
   },
   {
    "n": "EVO Singapore 2027",
@@ -279,6 +361,16 @@
    "e": "2027-01-17",
    "u": "https://www.shacknews.com/article/149839/tekken-world-tour-finals-evo-singapore-january-2027",
    "src": "shacknews.com"
+  },
+  {
+   "n": "Game On Expo 2027",
+   "c": "Phoenix, AZ",
+   "s": "2027-01-15",
+   "e": "2027-01-17",
+   "u": "https://www.eventeny.com/events/gameonexpo-29634/",
+   "src": "eventeny.com",
+   "v": "Phoenix Convention Center, 100 N 3rd St, Phoenix, AZ 85004",
+   "k": 1
   },
   {
    "n": "MegaCon Live Dublin 2027",
@@ -313,6 +405,14 @@
    "src": "thepopverse.com"
   },
   {
+   "n": "Game-itoba 2027",
+   "c": "Winnipeg, MB",
+   "s": "2027-01-29",
+   "e": "2027-01-31",
+   "u": "https://fancons.com/events/info/28819/game-itoba-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "Liverpool Anime & Gaming Con 2027",
    "c": "Aintree, UK",
    "s": "2027-01-30",
@@ -320,6 +420,22 @@
    "u": "https://www.eventbrite.co.uk/e/liverpool-anime-gaming-con-2027-tickets-2002633383359",
    "src": "eventbrite.co.uk",
    "v": "Aintree Racecourse, Ormskirk Road, Aintree L9 5AS, UK"
+  },
+  {
+   "n": "Birmingham Anime & Gaming Con 2027",
+   "c": "Birmingham, UK",
+   "s": "2027-02-06",
+   "e": "2027-02-07",
+   "u": "https://fancons.com/events/info/29241/birmingham-anime-and-gaming-con-2027",
+   "src": "fancons.com"
+  },
+  {
+   "n": "CalComicCon 2027",
+   "c": "Anaheim, CA",
+   "s": "2027-02-06",
+   "e": "2027-02-07",
+   "u": "https://fancons.com/events/info/29257/calcomiccon-2027",
+   "src": "fancons.com"
   },
   {
    "n": "Leeds Gaming Market 2027",
@@ -385,6 +501,15 @@
    "k": 1
   },
   {
+   "n": "Steam Next Fest: February 2027",
+   "c": "Online",
+   "s": "2027-02-22",
+   "e": "2027-03-01",
+   "u": "https://store.steampowered.com/sale/nextfest",
+   "src": "Steamworks",
+   "o": 1
+  },
+  {
    "n": "Bristol Video Games Expo 2027",
    "c": "Bristol, UK",
    "s": "2027-02-27",
@@ -402,6 +527,16 @@
    "u": "https://fancons.com/events/info/28885/lake-george-games-expo---winter-2027",
    "src": "fancons.com",
    "k": 1
+  },
+  {
+   "n": "Pokémon Presents (Pokémon Day)",
+   "c": "Online",
+   "s": "2027-02-27",
+   "e": "2027-02-27",
+   "u": "https://www.pokemon.com/",
+   "src": "usually Feb 27, date approximate",
+   "o": 1,
+   "a": "Usually on Pokémon Day, Feb 27 (time to be announced)"
   },
   {
    "n": "Bolton Gaming Market 2027",
@@ -438,11 +573,35 @@
    "src": "fancons.com"
   },
   {
+   "n": "Dublin Comic Con: Spring Edition 2027",
+   "c": "Dublin, Ireland",
+   "s": "2027-03-06",
+   "e": "2027-03-07",
+   "u": "https://fancons.com/events/info/28625/dublin-comic-con-spring-edition-2027",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Power Comic Con 2027",
+   "c": "Glasgow, Scotland, UK",
+   "s": "2027-03-06",
+   "e": "2027-03-07",
+   "u": "https://fancons.com/events/info/28117/power-comic-con-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "CBF Isekai 2027",
    "c": "Macon, GA",
    "s": "2027-03-13",
    "e": "2027-03-14",
    "u": "https://fancons.com/events/info/28992/cbf-isekai-2027",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Comic Con Dornbirn 2027",
+   "c": "Dornbirn, Austria",
+   "s": "2027-03-13",
+   "e": "2027-03-14",
+   "u": "https://fancons.com/events/info/28464/comic-con-dornbirn-2027",
    "src": "fancons.com"
   },
   {
@@ -479,12 +638,40 @@
    "src": "fancons.com"
   },
   {
+   "n": "Cardiff Anime & Gaming Con 2027",
+   "c": "Cardiff, Wales, UK",
+   "s": "2027-03-20",
+   "e": "2027-03-21",
+   "u": "https://fancons.com/events/info/29242/cardiff-anime-and-gaming-con-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "Crash Bandi-Con 2027",
    "c": "Grapevine, TX",
    "s": "2027-03-20",
    "e": "2027-03-20",
    "u": "https://fancons.com/events/info/28623/crash-bandi-con-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Indy Classic Computer and Video Game Expo 2027",
+   "c": "Indianapolis, IN",
+   "s": "2027-03-20",
+   "e": "2027-03-21",
+   "u": "https://indyclassic.org/",
+   "src": "official site",
+   "v": "Wyndham Indianapolis Airport Hotel",
+   "k": 1
+  },
+  {
+   "n": "Minecraft Live (spring)",
+   "c": "Online",
+   "s": "2027-03-20",
+   "e": "2027-03-20",
+   "u": "https://www.minecraft.net/en-us/live",
+   "src": "official site, date approximate",
+   "o": 1,
+   "a": "Spring 2027 (date to be announced)"
   },
   {
    "n": "Cardiff Gaming Market 2027",
@@ -547,6 +734,14 @@
    "v": "Sugden Sports Centre, 114 Grosvenor Street, Manchester M1 7HL, UK"
   },
   {
+   "n": "Planet Comicon Kansas City 2027",
+   "c": "Kansas City, MO",
+   "s": "2027-04-02",
+   "e": "2027-04-04",
+   "u": "https://fancons.com/events/info/29090/planet-comicon-kansas-city-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "Pintastic Pinball & Game Room Expo",
    "c": "Marlborough, MA",
    "s": "2027-04-08",
@@ -570,6 +765,16 @@
    "e": "2027-04-19",
    "u": "https://www.gamedeveloper.com/press-release/london-games-festival-locks-dates-and-new-venue-for-2027",
    "src": "gamedeveloper.com"
+  },
+  {
+   "n": "Retro Expo 2027",
+   "c": "Plano, TX",
+   "s": "2027-04-17",
+   "e": "2027-04-18",
+   "u": "https://www.retroexpo.com/",
+   "src": "official site",
+   "v": "Plano Event Center, Plano, TX",
+   "k": 1
   },
   {
    "n": "Spokane Expo 2027",
@@ -653,6 +858,16 @@
    "src": "conventiongrid.com"
   },
   {
+   "n": "RetroGamesCon Mainz 2027",
+   "c": "Mainz, Germany",
+   "s": "2027-05-08",
+   "e": "2027-05-08",
+   "u": "https://www.messen.de/de/22886/mainz/retrogamescon-mainz/info",
+   "src": "messen.de",
+   "v": "Altes Postlager, Mombacher Strasse 11-15, 55122 Mainz",
+   "k": 1
+  },
+  {
    "n": "Retropalooza Houston 2027",
    "c": "Pasadena, TX",
    "s": "2027-05-08",
@@ -688,6 +903,14 @@
    "src": "reverbinc.com"
   },
   {
+   "n": "Comic Con Revolution 2027",
+   "c": "Ontario, CA",
+   "s": "2027-05-22",
+   "e": "2027-05-23",
+   "u": "https://fancons.com/events/info/28604/comic-con-revolution-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "TwitchCon Berlin",
    "c": "Berlin, Germany",
    "s": "2027-05-22",
@@ -712,6 +935,14 @@
    "src": "thepopverse.com"
   },
   {
+   "n": "Fan Expo Philadelphia 2027",
+   "c": "Philadelphia, PA",
+   "s": "2027-05-28",
+   "e": "2027-05-30",
+   "u": "https://fancons.com/events/info/28329/fan-expo-philadelphia-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "Thy Geekdom Con 2027",
    "c": "Oaks, PA",
    "s": "2027-05-28",
@@ -730,6 +961,24 @@
    "k": 1
   },
   {
+   "n": "Summer Game Fest 2027",
+   "c": "Online · Los Angeles",
+   "s": "2027-06-04",
+   "e": "2027-06-04",
+   "u": "https://www.summergamefest.com/",
+   "src": "dates approximate",
+   "o": 1,
+   "a": "Early June 2027 (date to be announced)"
+  },
+  {
+   "n": "Lehigh Valley Comic Convention 2027",
+   "c": "Allentown, PA",
+   "s": "2027-06-05",
+   "e": "2027-06-06",
+   "u": "https://fancons.com/events/info/28740/lehigh-valley-comic-convention-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "RetroFest UK 2027",
    "c": "Swindon, UK",
    "s": "2027-06-05",
@@ -738,6 +987,16 @@
    "src": "retrofest.uk",
    "v": "STEAM Museum of the Great Western Railway, Fire Fly Avenue, Swindon SN2 2EY, UK",
    "k": 1
+  },
+  {
+   "n": "Xbox Games Showcase 2027",
+   "c": "Online",
+   "s": "2027-06-06",
+   "e": "2027-06-06",
+   "u": "https://news.xbox.com/",
+   "src": "dates approximate",
+   "o": 1,
+   "a": "Early June 2027 (date to be announced)"
   },
   {
    "n": "Origins Game Fair",
@@ -779,6 +1038,25 @@
    "u": "https://www.eventbrite.co.uk/e/portsmouth-anime-gaming-con-2027-tickets-2002641866733",
    "src": "eventbrite.co.uk",
    "v": "Portsmouth Marriott Hotel, Southampton Rd, Cosham, Portsmouth PO6 4SH, UK"
+  },
+  {
+   "n": "RetroGamesCon Speyer 2027",
+   "c": "Speyer, Germany",
+   "s": "2027-06-12",
+   "e": "2027-06-12",
+   "u": "https://www.messen.de/de/23218/speyer/retrogamescon-speyer/info",
+   "src": "messen.de",
+   "v": "Stadthalle Speyer, Obere Langgasse 33, 67346 Speyer",
+   "k": 1
+  },
+  {
+   "n": "Steam Next Fest: June 2027",
+   "c": "Online",
+   "s": "2027-06-14",
+   "e": "2027-06-21",
+   "u": "https://store.steampowered.com/sale/nextfest",
+   "src": "Steamworks",
+   "o": 1
   },
   {
    "n": "PAX Unplugged Houston 2027",
@@ -845,6 +1123,14 @@
    "s": "2027-07-15",
    "e": "2027-07-18",
    "u": "https://fancons.com/events/info/24777/connecticon-2027",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Anime Festival Orlando 2027",
+   "c": "Orlando, FL",
+   "s": "2027-07-16",
+   "e": "2027-07-18",
+   "u": "https://fancons.com/events/info/28484/anime-festival-orlando-2027",
    "src": "fancons.com"
   },
   {
@@ -936,6 +1222,14 @@
    "k": 1
   },
   {
+   "n": "Anime Wonder Texas 2027",
+   "c": "Waco, TX",
+   "s": "2027-08-14",
+   "e": "2027-08-15",
+   "u": "https://fancons.com/events/info/29173/anime-wonder-texas-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "Gamescom",
    "c": "Cologne, Germany",
    "s": "2027-08-25",
@@ -996,6 +1290,14 @@
    "src": "conventiongrid.com"
   },
   {
+   "n": "Rose City Comic Con 2027",
+   "c": "Portland, OR",
+   "s": "2027-09-10",
+   "e": "2027-09-12",
+   "u": "https://fancons.com/events/info/29158/rose-city-comic-con-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "Summer Birmingham Anime & Gaming Con 2027",
    "c": "Birmingham, UK",
    "s": "2027-09-11",
@@ -1039,6 +1341,14 @@
    "v": "Mercure Grand Hotel, Broad Street, Bristol BS1 2EL, UK"
   },
   {
+   "n": "Comic Con Nebraska 2027",
+   "c": "Omaha, NE",
+   "s": "2027-10-02",
+   "e": "2027-10-03",
+   "u": "https://fancons.com/events/info/29204/comic-con-nebraska-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "PAX Aus 2027",
    "c": "Melbourne, Australia",
    "s": "2027-10-08",
@@ -1066,12 +1376,37 @@
    "k": 1
   },
   {
+   "n": "Newcastle Anime & Gaming Con 2027",
+   "c": "Newcastle upon Tyne, UK",
+   "s": "2027-10-16",
+   "e": "2027-10-17",
+   "u": "https://fancons.com/events/info/29024/newcastle-anime-and-gaming-con-2027",
+   "src": "fancons.com"
+  },
+  {
    "n": "gamescom asia x Thailand Game Show 2027",
    "c": "Bangkok, Thailand",
    "s": "2027-10-21",
    "e": "2027-10-24",
    "u": "https://www.showsbee.com/fairs/99775-gamescom-asia-2027.html",
    "src": "showsbee.com"
+  },
+  {
+   "n": "Animate! Raleigh 2027",
+   "c": "Raleigh, NC",
+   "s": "2027-10-22",
+   "e": "2027-10-24",
+   "u": "https://galaxycon.com/pages/animate-raleigh",
+   "src": "fancons.com / organizer",
+   "v": "Raleigh Convention Center, Raleigh, NC"
+  },
+  {
+   "n": "Anime Expo Chibi 2027",
+   "c": "Ontario, CA",
+   "s": "2027-10-22",
+   "e": "2027-10-24",
+   "u": "https://fancons.com/events/info/28586/anime-expo-chibi-2027",
+   "src": "fancons.com"
   },
   {
    "n": "Paris Games Week 2027",
@@ -1087,6 +1422,22 @@
    "s": "2027-10-29",
    "e": "2027-10-31",
    "u": "https://fancons.com/events/info/27304/derpycon-2027",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Chattanooga Comic Con 2027",
+   "c": "Chattanooga, TN",
+   "s": "2027-11-06",
+   "e": "2027-11-07",
+   "u": "https://fancons.com/events/info/29248/chattanooga-comic-con-2027",
+   "src": "fancons.com"
+  },
+  {
+   "n": "Brighton Anime & Gaming Con 2027",
+   "c": "Brighton, UK",
+   "s": "2027-11-27",
+   "e": "2027-11-28",
+   "u": "https://fancons.com/events/info/29239/brighton-anime-and-gaming-con-2027",
    "src": "fancons.com"
   }
  ]
