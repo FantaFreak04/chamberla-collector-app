@@ -378,14 +378,14 @@ public class MainActivity extends AppCompatActivity {
             if (aul == null) {
                 aul = st -> {
                     if (st.installStatus() == com.google.android.play.core.install.model.InstallStatus.DOWNLOADED)
-                        js("window.gcUpdReady&&gcUpdReady()");
+                        js("window.gcPlayUpdReady&&gcPlayUpdReady()");
                 };
                 aum.registerListener(aul);
             }
             aum.getAppUpdateInfo().addOnSuccessListener(info -> {
                 try {
                     if (info.installStatus() == com.google.android.play.core.install.model.InstallStatus.DOWNLOADED) {
-                        js("window.gcUpdReady&&gcUpdReady()");
+                        js("window.gcPlayUpdReady&&gcPlayUpdReady()");
                         return;
                     }
                     if (info.updateAvailability() == com.google.android.play.core.install.model.UpdateAvailability.UPDATE_AVAILABLE
