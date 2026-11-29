@@ -16,6 +16,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="chamberla" android:host="add" />
+                <data android:scheme="chamberla" android:host="discord" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
