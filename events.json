@@ -247,7 +247,8 @@
    "at": "2026-12-11T00:30:00Z",
    "o": 1,
    "u": "https://thegameawards.com",
-   "src": "official announcement"
+   "src": "official announcement",
+   "f": 1
   },
   {
    "n": "Miryokucon 2026",
@@ -320,7 +321,9 @@
    "e": "2027-01-10",
    "u": "https://gamesdonequick.com/",
    "src": "official announcement",
-   "o": 1
+   "o": 1,
+   "f": 1,
+   "w": "https://www.twitch.tv/gamesdonequick"
   },
   {
    "n": "Anime Los Angeles 2027",
@@ -536,7 +539,8 @@
    "u": "https://www.pokemon.com/",
    "src": "usually Feb 27, date approximate",
    "o": 1,
-   "a": "Usually on Pokémon Day, Feb 27 (time to be announced)"
+   "a": "Usually on Pokémon Day, Feb 27 (time to be announced)",
+   "f": 1
   },
   {
    "n": "Bolton Gaming Market 2027",
@@ -671,7 +675,8 @@
    "u": "https://www.minecraft.net/en-us/live",
    "src": "official site, date approximate",
    "o": 1,
-   "a": "Spring 2027 (date to be announced)"
+   "a": "Spring 2027 (date to be announced)",
+   "f": 1
   },
   {
    "n": "Cardiff Gaming Market 2027",
@@ -968,7 +973,8 @@
    "u": "https://www.summergamefest.com/",
    "src": "dates approximate",
    "o": 1,
-   "a": "Early June 2027 (date to be announced)"
+   "a": "Early June 2027 (date to be announced)",
+   "f": 1
   },
   {
    "n": "Lehigh Valley Comic Convention 2027",
@@ -996,7 +1002,8 @@
    "u": "https://news.xbox.com/",
    "src": "dates approximate",
    "o": 1,
-   "a": "Early June 2027 (date to be announced)"
+   "a": "Early June 2027 (date to be announced)",
+   "f": 1
   },
   {
    "n": "Origins Game Fair",
