@@ -366,6 +366,40 @@ public class MainActivity extends AppCompatActivity {
         scheduleNotify();
     }
 
+    /* Google Play build only: ask Play whether a newer version exists and offer a background update (at most once a day). */
+    private com.google.android.play.core.appupdate.AppUpdateManager aum;
+    private com.google.android.play.core.install.InstallStateUpdatedListener aul;
+
+    private void checkPlayUpdate() {
+        if (!play()) return;
+        try {
+            final SharedPreferences sp = getSharedPreferences("upd", MODE_PRIVATE);
+            if (aum == null) aum = com.google.android.play.core.appupdate.AppUpdateManagerFactory.create(this);
+            if (aul == null) {
+                aul = st -> {
+                    if (st.installStatus() == com.google.android.play.core.install.model.InstallStatus.DOWNLOADED)
+                        js("window.gcUpdReady&&gcUpdReady()");
+                };
+                aum.registerListener(aul);
+            }
+            aum.getAppUpdateInfo().addOnSuccessListener(info -> {
+                try {
+                    if (info.installStatus() == com.google.android.play.core.install.model.InstallStatus.DOWNLOADED) {
+                        js("window.gcUpdReady&&gcUpdReady()");
+                        return;
+                    }
+                    if (info.updateAvailability() == com.google.android.play.core.install.model.UpdateAvailability.UPDATE_AVAILABLE
+                            && info.isUpdateTypeAllowed(com.google.android.play.core.install.model.AppUpdateType.FLEXIBLE)) {
+                        long now = System.currentTimeMillis();
+                        if (now - sp.getLong("last", 0) < 24L * 3600 * 1000) return;
+                        sp.edit().putLong("last", now).apply();
+                        aum.startUpdateFlowForResult(info, com.google.android.play.core.install.model.AppUpdateType.FLEXIBLE, this, 7731);
+                    }
+                } catch (Exception e) { /* ignore */ }
+            });
+        } catch (Exception e) { /* ignore */ }
+    }
+
     @Override
     protected void onNewIntent(android.content.Intent i) {
         super.onNewIntent(i);
@@ -378,6 +412,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
+        checkPlayUpdate();
         fg = true;
         ((android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE)).cancelAll();
     }
@@ -594,6 +629,11 @@ public class MainActivity extends AppCompatActivity {
                 }
                 js("window.onUpdate(" + JSONObject.quote(res) + "," + JSONObject.quote(msg) + ")");
             }).start();
+        }
+
+        @JavascriptInterface
+        public void finishUpdate() {
+            runOnUiThread(() -> { try { if (aum != null) aum.completeUpdate(); } catch (Exception e) { /* ignore */ } });
         }
 
         @JavascriptInterface
