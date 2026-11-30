@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><!--gc-build:20261130033118--><meta charset="utf-8"><meta property="og:title" content="Chamberla Collector"><meta property="og:description" content="Track, verify and show off your physical video game collection. Compare with friends."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="description" content="Track, verify and show off your physical video game collection.">
+<!DOCTYPE html><html lang="en"><head><!--gc-build:20261130033351--><meta charset="utf-8"><meta property="og:title" content="Chamberla Collector"><meta property="og:description" content="Track, verify and show off your physical video game collection. Compare with friends."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="description" content="Track, verify and show off your physical video game collection.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chamberla Collector</title>
 <style>
@@ -372,7 +372,7 @@ function renderGoals(){const el=$('goals');const gs=[...goal].filter(p=>(lists[p
  el.innerHTML=gs.map(p=>{const L=lists[p]||PRE[p],miss=missingOf(p),have=L.length-miss.length;let cost='';if(PX[p]){let c=0,n=0;miss.forEach(t=>{const v=PX[p][key(t)];if(v&&v[fin]!=null){c+=v[fin];n++}});if(n)cost='<span class="pxv"> · about '+m$(c)+' to finish ('+FIN[fin]+' prices, '+n+' of '+miss.length+' priced)</span>'}
   return '<div class="stat" style="margin-bottom:6px"><b>'+badge(mfOf2(p))+esc(p)+'</b><span>Goal: '+have+' of '+L.length+' · '+miss.length+' left'+cost+'</span><div class="bar"><i style="width:'+(L.length?have/L.length*100:0)+'%"></i></div></div>'}).join('')}
 const mfOf2=n=>/neo geo/i.test(n)?'SNK':/turbografx|pc engine/i.test(n)?'NEC':/^3do/i.test(n)?'3DO':/intellivision/i.test(n)?'Mattel':/colecovision/i.test(n)?'Coleco':/atari/i.test(n)?'Atari':/xbox/i.test(n)?'Xbox':/playstation|psp|vita|ps\d/i.test(n)?'PlayStation':/sega|genesis|dreamcast|saturn|master system|game gear|32x/i.test(n)?'Sega':'Nintendo';
-const BK=['gc-ed','gc-pko','gc-pkd','gc-off','gc-tot','gc-lists','gc-add','gc-wish','gc-goal','gc-cond','gc-man','gc-xtra','gc-xval','gc-upc','gc-own','gc-grid','gc-tiles','gc-tw','gc-sth','gc-mfh','gc-px','gc-fin','gc-sort','gc-ms','gc-undo','gc-adt','gc-recaps','gc-recshow','gc-meta','gc-cg','gc-palerts','gc-evpin','gc-evgo','gc-ver','gc-rivals','gc-d2dx','gc-showtot','gc-set','gc-mini','gc-vh','gc-chh','gc-ph','gc-verm'];
+const BK=['gc-ed','gc-pko','gc-pkd','gc-off','gc-tot','gc-lists','gc-add','gc-wish','gc-goal','gc-cond','gc-man','gc-xtra','gc-xval','gc-upc','gc-own','gc-grid','gc-tiles','gc-tw','gc-sth','gc-mfh','gc-px','gc-fin','gc-sort','gc-ms','gc-undo','gc-adt','gc-recaps','gc-recshow','gc-meta','gc-cg','gc-palerts','gc-evpin','gc-evgo','gc-ver','gc-rivals','gc-d2dx','gc-showtot','gc-set','gc-mini','gc-vh','gc-chh','gc-ph','gc-verm','gc-cards'];
 function overlay(html){const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;overscroll-behavior:contain;background:rgba(0,0,0,.6);z-index:97;display:flex;align-items:flex-start;justify-content:center;padding:12px;overflow:auto';o.innerHTML='<div class="mdl">'+html+'</div>';o.onclick=e=>{if(e.target===o)o.remove()};document.body.appendChild(o);return o}
 function openToolsPanel(){
  const plats=[...new Set([...Object.keys(PRE),...Object.keys(lists)])].sort();
@@ -474,7 +474,7 @@ function openSettings(){const o=overlay('<h3 style="margin:0 0 10px">Settings</h
  const draw=()=>{box.innerHTML=IC.map((c,k)=>'<button data-ic="'+k+'" aria-label="'+c[0]+'" title="'+c[0]+'" style="width:48px;height:48px;padding:0;border-radius:12px;background:#'+c[1]+';border:3px solid '+(k===cur?'var(--ac)':'transparent')+';display:flex;align-items:center;justify-content:center"><span style="display:block;width:16px;height:16px;background:#'+c[2]+';transform:rotate(45deg);border-radius:2px"></span></button>').join('');
   box.querySelectorAll('[data-ic]').forEach(b=>b.onclick=()=>{if(!can){msg.textContent='Changing the app icon needs the latest Android app. Update it from the menu, Check for updates.';return}const k=+b.dataset.ic;try{Android.setIcon(k);cur=k;lss('gc-icon',String(k));msg.textContent=IC[k][0]+' icon set. Your phone may take a few seconds to show it.';draw()}catch(e){msg.textContent='Could not change the icon.'}})};draw();if(!can)msg.textContent='Needs the latest Android app.'}
  o.querySelector('#stcp').checked=!!SET.compact};
- {const bv='20261130033118',vs=$('stver')||o.querySelector('#stver');if(vs){const f=bv.length===14?bv.slice(0,4)+'-'+bv.slice(4,6)+'-'+bv.slice(6,8)+' '+bv.slice(8,10)+':'+bv.slice(10,12)+' UTC':'web';vs.textContent=verLabel()+' · page build '+f+(location.pathname.indexOf('/remote/')>=0?' (downloaded update)':location.pathname.indexOf('/assets/')>=0?' (bundled in app)':'')}}
+ {const bv='20261130033351',vs=$('stver')||o.querySelector('#stver');if(vs){const f=bv.length===14?bv.slice(0,4)+'-'+bv.slice(4,6)+'-'+bv.slice(6,8)+' '+bv.slice(8,10)+':'+bv.slice(10,12)+' UTC':'web';vs.textContent=verLabel()+' · page build '+f+(location.pathname.indexOf('/remote/')>=0?' (downloaded update)':location.pathname.indexOf('/assets/')>=0?' (bundled in app)':'')}}
 
  paint();o.querySelector('#stpn').onclick=()=>{o.remove();openPatch()};const ch=()=>{saveSet();applySet();paint()};
  o.onclick=e=>{const t=e.target;if(t===o){o.remove();return}if(t.dataset.th){SET.theme=t.dataset.th;ch()}else if(t.dataset.ac!==undefined&&t.tagName==='BUTTON'){SET.accent=t.dataset.ac;ch()}else if(t.dataset.fn){SET.font=t.dataset.fn;ch()}else if(t.dataset.sz){SET.size=t.dataset.sz;ch()}else if(t.id==='strs'){SET={theme:'auto',accent:'',size:'M',compact:false,font:'pixel'};ch()}else if(t.id==='stgy'){pickCsv(r=>{o.querySelector('#stgm').textContent=r.err?r.err:'Imported '+r.added+' games ('+r.dup+' already in your collection'+(r.skip?', '+r.skip+' skipped: not owned physical games':'')+').';if(!r.err){render();importSummary(r)}})}else if(t.id==='stsy'){o.remove();openTools()}else if(t.id==='ster'){let a=[];try{a=JSON.parse(localStorage.getItem('gc-errlog')||'[]')}catch(e){}const txt=a.length?a.join('\n'):'No errors recorded.';const q=overlay('<h3 style="margin:0 0 8px">Error log</h3><p class="mu" style="font-size:12px">Send this to support if something breaks. It stays on your device until you copy it.</p><pre style="white-space:pre-wrap;font-size:11px;max-height:50vh;overflow:auto">'+esc(txt)+'</pre><div class="ctl"><button id="ercp">Copy</button><button id="ercl">Clear</button><button id="erdn">Done</button></div>');q.onclick=ev=>{const i=ev.target.id;if(ev.target===q||i==='erdn')q.remove();else if(i==='ercl'){try{localStorage.removeItem('gc-errlog')}catch(e){}q.remove()}else if(i==='ercp'){try{navigator.clipboard.writeText(txt);snack('Copied')}catch(e){}}}}else if(t.id==='stdn')o.remove()};
@@ -672,7 +672,7 @@ function openMsOld(){const d=msCalc();const chips=(r)=>MST.map((m,i)=>{const on=
 
 /* ===== accounts, cloud sync and friends (Supabase) ===== */
 const SB_URL_DEFAULT='https://fgthrufwoffgyvkbxizb.supabase.co',SB_KEY_DEFAULT='sb_publishable_bOvuz7JQmXTgIXfuy1-l8g_48CME3P7';
-const SBK=['gc-ed','gc-pko','gc-pkd','gc-mode','gc-off','gc-tot','gc-lists','gc-add','gc-wish','gc-goal','gc-cond','gc-man','gc-xtra','gc-xval','gc-upc','gc-adt','gc-recaps','gc-recshow','gc-ms','gc-vh','gc-chh','gc-meta','gc-cg','gc-palerts','gc-evpin','gc-evgo','gc-ver','gc-rivals','gc-d2dx','gc-msghide','gc-verm'];
+const SBK=['gc-ed','gc-pko','gc-pkd','gc-mode','gc-off','gc-tot','gc-lists','gc-add','gc-wish','gc-goal','gc-cond','gc-man','gc-xtra','gc-xval','gc-upc','gc-adt','gc-recaps','gc-recshow','gc-ms','gc-vh','gc-chh','gc-meta','gc-cg','gc-palerts','gc-evpin','gc-evgo','gc-ver','gc-rivals','gc-d2dx','gc-msghide','gc-verm','gc-cards'];
 const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 function sbCfg(){let c={};try{c=JSON.parse(lsg('gc-sbc')||'{}')||{}}catch(e){}return{url:(SB_URL_DEFAULT||c.url||'').replace(/\/+$/,''),key:SB_KEY_DEFAULT||c.key||''}}
 function sbSess(){try{return JSON.parse(lsg('gc-sbs')||'null')}catch(e){return null}}
@@ -1811,6 +1811,12 @@ const PAGE_VER='78.12';
 function verLabel(){let b=0;try{if(window.Android&&Android.appBuild)b=Android.appBuild()}catch(e){}const pb=parseInt(PAGE_VER,10);let pl=false;try{pl=!!Android.isPlay()}catch(e){}return 'Version '+PAGE_VER+(b?' · app build '+b+(b<pb&&!pl?' (a newer app is available)':''):'')}
 
 const PATCH=[
+ {d:'Nov 29, 2026',t:'Cards: Pokémon expansion lists',i:[
+  'New: a Games | Cards switch at the top of Home. Cards starts with the Pokémon Trading Card Game: browse every expansion, see its set logo, and tap cards to mark the ones you own.',
+  'New: tick which versions you own (holo, reverse holo, 1st Edition and more) from the ... button on a card. Filter a set by All, Owned or Missing, or search by name or number.',
+  'Your cards back up and sync with your account like the rest of your collection. Cards need an internet connection to load the lists and card art.',
+  'Prefer games only? Turn off Show the Cards tab in Settings.'
+ ]},
  {d:'Nov 29, 2026',t:'Discord linking and profile sections',i:[
   'New: link Discord to show a verified Discord name on your profile. Xbox, PlayStation and Steam accounts linked in Discord show too, and your Steam activity fills in by itself. You choose what friends see. Discord and Xbox names open their profiles.',
   'New: rearrange your profile sections. Tap Arrange sections, then drag the handle on the side. Year recap and Milestones are sections too, and Milestones now scrolls sideways.',
@@ -2126,7 +2132,7 @@ function openGame(p,k,title){
   
 +'<div id="gph">'+priceChart(ck,pr)+'</div>'
   +'<div id="gsoc"></div><div id="gxt"></div>'
-  +'<b>Find it online</b><p class="mu" style="margin:2px 0 8px;font-size:12px">Opens a search in your browser. Check the condition and seller before you buy.</p><div>'+L.map(([n,u])=>'<a class="lnk" target="_blank" rel="noopener noreferrer" href="'+u+'">'+n+'</a>').join('')+'</div>'+(own&&!man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gun" data-p="'+esc(p)+'" data-k="'+esc(k)+'" style="margin-top:14px">Remove from my collection</button>':'')+(man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gdel" style="margin-top:14px">Delete this hand-added game</button>':'')+'<small class="mu" style="display:block;margin-top:10px;font-size:10px;opacity:.6">App build 20261130033118</small>');
+  +'<b>Find it online</b><p class="mu" style="margin:2px 0 8px;font-size:12px">Opens a search in your browser. Check the condition and seller before you buy.</p><div>'+L.map(([n,u])=>'<a class="lnk" target="_blank" rel="noopener noreferrer" href="'+u+'">'+n+'</a>').join('')+'</div>'+(own&&!man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gun" data-p="'+esc(p)+'" data-k="'+esc(k)+'" style="margin-top:14px">Remove from my collection</button>':'')+(man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gdel" style="margin-top:14px">Delete this hand-added game</button>':'')+'<small class="mu" style="display:block;margin-top:10px;font-size:10px;opacity:.6">App build 20261130033351</small>');
  o.querySelector('#gx').onclick=()=>o.remove();
  try{window.__gameExtra&&window.__gameExtra(o,p,k,title,ck,own)}catch(e){}try{window.__gameSocial&&window.__gameSocial(o,p,k,title,ck)}catch(e){}
  const d=o.querySelector('#gdesc');
@@ -2423,14 +2429,15 @@ if(!window.Android){(function(){
  const BASE='https://fantafreak04.github.io/chamberla-collector-app/cards/pokemon/',IMG='https://assets.tcgdex.net/en/',SYM='https://assets.tcgdex.net/univ/';
  const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
  let own={};try{own=JSON.parse(ls('gc-cards')||'{}')||{}}catch(e){own={}}
- const saveOwn=()=>ls('gc-cards',JSON.stringify(own));
+ let _nest=null;const nest=()=>{if(!_nest){_nest={};Object.keys(own).forEach(k=>{const i=k.indexOf('|');(_nest[k.slice(0,i)]=_nest[k.slice(0,i)]||{})[k.slice(i+1)]=own[k]})}return _nest};
+ const saveOwn=()=>{_nest=null;ls('gc-cards',JSON.stringify(own));try{scheduleSync()}catch(e){}};
  const VL={normal:'Normal',holo:'Holo',reverse:'Reverse holo','1st-edition':'1st Edition',metal:'Metal',lenticular:'Lenticular'};
  const vlabel=v=>VL[v]||String(v).replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
  let IDX=null,SETS={},cur=null,filt='all',q='',sq='',back=0;
  const hid=()=>ls('gc-nocards')==='1';
  const isOff=(n,off)=>/^\d+$/.test(n)&&+n<=off;
- const has=(sid,n)=>{const a=(own[sid]||{})[n];return !!(a&&a.length)};
- function stat(s){const o=own[s.id]||{};let a=0,x=0;Object.keys(o).forEach(n=>{if(!o[n]||!o[n].length)return;isOff(n,s.off)?a++:x++});return{a,x}}
+ const has=(sid,n)=>{const a=own[sid+'|'+n];return !!(a&&a.length)};
+ function stat(s){const o=nest()[s.id]||{};let a=0,x=0;Object.keys(o).forEach(n=>{if(!o[n]||!o[n].length)return;isOff(n,s.off)?a++:x++});return{a,x}}
  function totals(){let c=0,st=0;if(!IDX)return{c:0,st:0};IDX.sets.forEach(s=>{const t=stat(s);if(t.a+t.x){c+=t.a+t.x;st++}});return{c,st}}
  async function getJ(u){const r=await fetch(u);if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
  async function loadIdx(){if(IDX)return IDX;try{IDX=await getJ(BASE+'index.json');ls('gc-cidx',JSON.stringify(IDX))}catch(e){try{IDX=JSON.parse(ls('gc-cidx')||'null')}catch(_){}}if(!IDX)throw Error('offline');return IDX}
@@ -2455,7 +2462,7 @@ if(!window.Android){(function(){
  box.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(b&&b.classList.contains('srow')){back=window.scrollY;q='';filt='all';openSet(b.dataset.set);return}
   if(e.target.closest('#cback')){cur=null;home();window.scrollTo(0,back);return}
   const mo=e.target.closest('.mo');if(mo){e.stopPropagation();sheet(cur,mo.dataset.n);return}
-  const tp=e.target.closest('.tp');if(tp){const n=tp.dataset.n;const o=own[cur]=own[cur]||{};if(has(cur,n))delete o[n];else o[n]=['o'];if(!Object.keys(o).length)delete own[cur];saveOwn();refresh();return}
+  const tp=e.target.closest('.tp');if(tp){const n=tp.dataset.n,k=cur+'|'+n;if(has(cur,n))delete own[k];else own[k]=['o'];saveOwn();refresh();return}
   const f=e.target.closest('[data-f]');if(f){filt=f.dataset.f;refresh();return}});
  let cards=null,sset=null;
  async function openSet(id,keep){cur=id;sset=IDX.sets.find(s=>s.id===id);if(!sset){cur=null;return home()}box.innerHTML='<div class="cbox mu">Loading…</div>';try{cards=await loadSet(id)}catch(e){box.innerHTML='<div class="cbox">Could not load this expansion.<div class="ctl" style="margin-top:8px"><button type="button" id="cback">Back</button></div></div>';return}if(!keep)window.scrollTo(0,0);setView()}
@@ -2469,8 +2476,8 @@ if(!window.Android){(function(){
    return '<div class="ct'+(o?' own':'')+'"><button type="button" class="tp" data-n="'+esc(c.n)+'" aria-pressed="'+o+'" aria-label="'+esc('#'+c.n+' '+c.nm+(o?', owned':', not owned'))+'"><img class="im" loading="lazy" alt="" src="'+esc(u)+'" onerror="this.style.visibility=\'hidden\'"><div class="cap"><b>'+esc(c.n)+'</b> '+esc(c.nm)+'</div></button>'+(o?'<span class="ck" aria-hidden="true">✓</span>':'')+'<button type="button" class="mo" data-n="'+esc(c.n)+'" aria-label="'+esc('Details and versions for '+c.nm)+'">⋯</button></div>'}).join('')||'<div class="mu" style="grid-column:1/-1;padding:14px 2px">Nothing here.</div>'}
  function sheet(sid,n){const c=cards.find(x=>x.n===n);if(!c)return;const vs=c.v&&c.v.length?c.v:[];
   const o=overlay('<h3 style="margin:0 0 2px">'+esc(c.nm)+'</h3><div class="mu" style="font-size:12px;margin:0 0 10px">#'+esc(c.n)+' · '+esc(sset.nm)+(c.r?' · '+esc(c.r):'')+'</div><div id="cvs"></div><div class="ctl" style="margin-top:6px"><button type="button" id="cvd" style="font-weight:600">Done</button></div>');
-  const draw=()=>{const a=(own[sid]||{})[n]||[];let h='';if(vs.length){h+='<div class="mu" style="font-size:12px;margin:0 0 6px">Tick the versions you own</div>';vs.forEach(v=>{const on=a.indexOf(v)>=0;h+='<button type="button" class="cvb'+(on?' on':'')+'" data-v="'+esc(v)+'" aria-pressed="'+on+'">'+(on?'✓ ':'')+esc(vlabel(v))+'</button>'})}else{const on=a.length>0;h+='<button type="button" class="cvb'+(on?' on':'')+'" data-v="o" aria-pressed="'+on+'">'+(on?'✓ ':'')+'Owned</button>'}o.querySelector('#cvs').innerHTML=h};
-  o.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=b.dataset.v,m=own[sid]=own[sid]||{};let a=(m[n]||[]).filter(x=>x!=='o');const i=a.indexOf(v);if(v==='o'){a=m[n]&&m[n].length?[]:['o']}else if(i>=0)a.splice(i,1);else a.push(v);if(a.length)m[n]=a;else delete m[n];if(!Object.keys(m).length)delete own[sid];saveOwn();draw();refresh()});
+  const draw=()=>{const a=own[sid+'|'+n]||[];let h='';if(vs.length){h+='<div class="mu" style="font-size:12px;margin:0 0 6px">Tick the versions you own</div>';vs.forEach(v=>{const on=a.indexOf(v)>=0;h+='<button type="button" class="cvb'+(on?' on':'')+'" data-v="'+esc(v)+'" aria-pressed="'+on+'">'+(on?'✓ ':'')+esc(vlabel(v))+'</button>'})}else{const on=a.length>0;h+='<button type="button" class="cvb'+(on?' on':'')+'" data-v="o" aria-pressed="'+on+'">'+(on?'✓ ':'')+'Owned</button>'}o.querySelector('#cvs').innerHTML=h};
+  o.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=b.dataset.v,k=sid+'|'+n,cu=own[k]||[];let a=cu.filter(x=>x!=='o');const i=a.indexOf(v);if(v==='o'){a=cu.length?[]:['o']}else if(i>=0)a.splice(i,1);else a.push(v);if(a.length)own[k]=a;else delete own[k];saveOwn();draw();refresh()});
   o.querySelector('#cvd').onclick=()=>o.remove();draw()}
  /* Settings: show or hide the Cards tab */
  const os=window.openSettings;if(typeof os==='function'){window.openSettings=function(){const r=os.apply(this,arguments);try{const a=document.getElementById('stgm');if(a&&!document.getElementById('stcd')){const l=document.createElement('label');l.className='t';l.style.cssText='display:block;margin:0 0 12px';l.innerHTML='<input type="checkbox" id="stcd"> Show the Cards tab';a.after(l);const cb=l.querySelector('input');cb.checked=!hid();cb.onchange=()=>{ls('gc-nocards',cb.checked?'0':'1');apply()}}}catch(e){}return r};try{$('set').onclick=window.openSettings}catch(e){}}
