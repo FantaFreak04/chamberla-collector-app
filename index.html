@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><!--gc-build:20261130034620--><meta charset="utf-8"><meta property="og:title" content="Chamberla Collector"><meta property="og:description" content="Track, verify and show off your physical video game collection. Compare with friends."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="description" content="Track, verify and show off your physical video game collection.">
+<!DOCTYPE html><html lang="en"><head><!--gc-build:20261130034850--><meta charset="utf-8"><meta property="og:title" content="Chamberla Collector"><meta property="og:description" content="Track, verify and show off your physical video game collection. Compare with friends."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="description" content="Track, verify and show off your physical video game collection.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chamberla Collector</title>
 <style>
@@ -474,7 +474,7 @@ function openSettings(){const o=overlay('<h3 style="margin:0 0 10px">Settings</h
  const draw=()=>{box.innerHTML=IC.map((c,k)=>'<button data-ic="'+k+'" aria-label="'+c[0]+'" title="'+c[0]+'" style="width:48px;height:48px;padding:0;border-radius:12px;background:#'+c[1]+';border:3px solid '+(k===cur?'var(--ac)':'transparent')+';display:flex;align-items:center;justify-content:center"><span style="display:block;width:16px;height:16px;background:#'+c[2]+';transform:rotate(45deg);border-radius:2px"></span></button>').join('');
   box.querySelectorAll('[data-ic]').forEach(b=>b.onclick=()=>{if(!can){msg.textContent='Changing the app icon needs the latest Android app. Update it from the menu, Check for updates.';return}const k=+b.dataset.ic;try{Android.setIcon(k);cur=k;lss('gc-icon',String(k));msg.textContent=IC[k][0]+' icon set. Your phone may take a few seconds to show it.';draw()}catch(e){msg.textContent='Could not change the icon.'}})};draw();if(!can)msg.textContent='Needs the latest Android app.'}
  o.querySelector('#stcp').checked=!!SET.compact};
- {const bv='20261130034620',vs=$('stver')||o.querySelector('#stver');if(vs){const f=bv.length===14?bv.slice(0,4)+'-'+bv.slice(4,6)+'-'+bv.slice(6,8)+' '+bv.slice(8,10)+':'+bv.slice(10,12)+' UTC':'web';vs.textContent=verLabel()+' · page build '+f+(location.pathname.indexOf('/remote/')>=0?' (downloaded update)':location.pathname.indexOf('/assets/')>=0?' (bundled in app)':'')}}
+ {const bv='20261130034850',vs=$('stver')||o.querySelector('#stver');if(vs){const f=bv.length===14?bv.slice(0,4)+'-'+bv.slice(4,6)+'-'+bv.slice(6,8)+' '+bv.slice(8,10)+':'+bv.slice(10,12)+' UTC':'web';vs.textContent=verLabel()+' · page build '+f+(location.pathname.indexOf('/remote/')>=0?' (downloaded update)':location.pathname.indexOf('/assets/')>=0?' (bundled in app)':'')}}
 
  paint();o.querySelector('#stpn').onclick=()=>{o.remove();openPatch()};const ch=()=>{saveSet();applySet();paint()};
  o.onclick=e=>{const t=e.target;if(t===o){o.remove();return}if(t.dataset.th){SET.theme=t.dataset.th;ch()}else if(t.dataset.ac!==undefined&&t.tagName==='BUTTON'){SET.accent=t.dataset.ac;ch()}else if(t.dataset.fn){SET.font=t.dataset.fn;ch()}else if(t.dataset.sz){SET.size=t.dataset.sz;ch()}else if(t.id==='strs'){SET={theme:'auto',accent:'',size:'M',compact:false,font:'pixel'};ch()}else if(t.id==='stgy'){pickCsv(r=>{o.querySelector('#stgm').textContent=r.err?r.err:'Imported '+r.added+' games ('+r.dup+' already in your collection'+(r.skip?', '+r.skip+' skipped: not owned physical games':'')+').';if(!r.err){render();importSummary(r)}})}else if(t.id==='stsy'){o.remove();openTools()}else if(t.id==='ster'){let a=[];try{a=JSON.parse(localStorage.getItem('gc-errlog')||'[]')}catch(e){}const txt=a.length?a.join('\n'):'No errors recorded.';const q=overlay('<h3 style="margin:0 0 8px">Error log</h3><p class="mu" style="font-size:12px">Send this to support if something breaks. It stays on your device until you copy it.</p><pre style="white-space:pre-wrap;font-size:11px;max-height:50vh;overflow:auto">'+esc(txt)+'</pre><div class="ctl"><button id="ercp">Copy</button><button id="ercl">Clear</button><button id="erdn">Done</button></div>');q.onclick=ev=>{const i=ev.target.id;if(ev.target===q||i==='erdn')q.remove();else if(i==='ercl'){try{localStorage.removeItem('gc-errlog')}catch(e){}q.remove()}else if(i==='ercp'){try{navigator.clipboard.writeText(txt);snack('Copied')}catch(e){}}}}else if(t.id==='stdn')o.remove()};
@@ -1837,6 +1837,7 @@ const PATCH=[
  {d:'Nov 29, 2026',t:'Cards: Pokémon expansion lists',i:[
   'New: a Games | Cards switch at the top of Home. Cards starts with the Pokémon Trading Card Game: browse every expansion, see its set logo, and tap cards to mark the ones you own.',
   'New: tick which versions you own (holo, reverse holo, 1st Edition and more) from the ... button on a card. Filter a set by All, Owned or Missing, or search by name or number.',
+  'New: tap Scan on the Cards tab, photograph a card, and the app reads its number and name and finds the expansion for you. No picking a set first.',
   'Your cards back up and sync with your account like the rest of your collection. Cards need an internet connection to load the lists and card art.',
   'Prefer games only? Turn off Show the Cards tab in Settings.'
  ]},
@@ -2155,7 +2156,7 @@ function openGame(p,k,title){
   
 +'<div id="gph">'+priceChart(ck,pr)+'</div>'
   +'<div id="gsoc"></div><div id="gxt"></div>'
-  +'<b>Find it online</b><p class="mu" style="margin:2px 0 8px;font-size:12px">Opens a search in your browser. Check the condition and seller before you buy.</p><div>'+L.map(([n,u])=>'<a class="lnk" target="_blank" rel="noopener noreferrer" href="'+u+'">'+n+'</a>').join('')+'</div>'+(own&&!man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gun" data-p="'+esc(p)+'" data-k="'+esc(k)+'" style="margin-top:14px">Remove from my collection</button>':'')+(man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gdel" style="margin-top:14px">Delete this hand-added game</button>':'')+'<small class="mu" style="display:block;margin-top:10px;font-size:10px;opacity:.6">App build 20261130034620</small>');
+  +'<b>Find it online</b><p class="mu" style="margin:2px 0 8px;font-size:12px">Opens a search in your browser. Check the condition and seller before you buy.</p><div>'+L.map(([n,u])=>'<a class="lnk" target="_blank" rel="noopener noreferrer" href="'+u+'">'+n+'</a>').join('')+'</div>'+(own&&!man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gun" data-p="'+esc(p)+'" data-k="'+esc(k)+'" style="margin-top:14px">Remove from my collection</button>':'')+(man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gdel" style="margin-top:14px">Delete this hand-added game</button>':'')+'<small class="mu" style="display:block;margin-top:10px;font-size:10px;opacity:.6">App build 20261130034850</small>');
  o.querySelector('#gx').onclick=()=>o.remove();
  try{window.__gameExtra&&window.__gameExtra(o,p,k,title,ck,own)}catch(e){}try{window.__gameSocial&&window.__gameSocial(o,p,k,title,ck)}catch(e){}
  const d=o.querySelector('#gdesc');
@@ -2476,13 +2477,14 @@ if(!window.Android){(function(){
  function credit(){return '<p class="mu" style="font-size:11px;margin:14px 2px 0">Card data and images by TCGdex. Pokémon and its card art belong to The Pokémon Company, Nintendo, Creatures and GAME FREAK. Chamberla Collector is not affiliated with or endorsed by them.</p>'}
  function home(){cur=null;const t=totals();const yr=d=>String(d||'').slice(0,4);const byS={};IDX.sets.forEach(s=>(byS[s.s]=byS[s.s]||[]).push(s));
   const order=IDX.series.filter(x=>byS[x.id]).sort((a,b)=>byS[b.id][0].d.localeCompare(byS[a.id][0].d));
-  const needle=sq.trim().toLowerCase();let h='<div class="cbox"><div class="mu" style="font-size:12px">Pokémon Trading Card Game</div><div style="font-size:22px;font-weight:700;margin-top:2px">'+t.c.toLocaleString('en-US')+' card'+(t.c===1?'':'s')+' owned</div><div class="mu" style="font-size:12px">'+t.st+' expansion'+(t.st===1?'':'s')+' started</div></div><div class="ctl" style="margin:0 0 10px"><input type="search" id="csq" placeholder="Search expansions…" aria-label="Search expansions" value="'+esc(sq)+'" style="flex:1;min-width:0"></div>';
+  const needle=sq.trim().toLowerCase();let h='<div class="cbox"><div class="mu" style="font-size:12px">Pokémon Trading Card Game</div><div style="font-size:22px;font-weight:700;margin-top:2px">'+t.c.toLocaleString('en-US')+' card'+(t.c===1?'':'s')+' owned</div><div class="mu" style="font-size:12px">'+t.st+' expansion'+(t.st===1?'':'s')+' started</div></div><div class="ctl" style="margin:0 0 10px"><input type="search" id="csq" placeholder="Search expansions…" aria-label="Search expansions" value="'+esc(sq)+'" style="flex:1;min-width:0"><button type="button" id="cscan" aria-label="Scan a card">📷 Scan</button></div>';
   let shown=0;order.forEach((se,si)=>{const list=byS[se.id].filter(s=>!needle||(s.nm+' '+s.ab+' '+s.id).toLowerCase().includes(needle));if(!list.length)return;shown++;const started=list.some(s=>{const x=stat(s);return x.a+x.x>0});
    h+='<details'+((needle||si===0||started)?' open':'')+'><summary>'+esc(se.name)+' <span class="mu" style="font-weight:400;font-size:12px">· '+list.length+'</span></summary>';
    list.forEach(s=>{const x=stat(s),p=s.off?Math.min(100,Math.round(x.a/s.off*100)):0;h+='<button type="button" class="srow" data-set="'+esc(s.id)+'" aria-label="'+esc(s.nm+', '+x.a+' of '+s.off+' owned')+'"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span style="display:flex;align-items:center;gap:9px;min-width:0"><img class="sy" loading="lazy" alt="" src="'+esc(SYM+s.s+'/'+s.id+'/symbol.webp')+'" onerror="this.style.visibility=\'hidden\'"><b>'+esc(s.nm)+'</b></span><span class="mu" style="font-size:12px;white-space:nowrap">'+x.a+' / '+s.off+(x.x?' +'+x.x:'')+'</span></div><div class="mu" style="font-size:11px">'+esc(s.ab?s.ab+' · ':'')+yr(s.d)+'</div><div class="cbar"><i style="width:'+p+'%"></i></div></button>'});h+='</details>'});
   if(!shown)h+='<div class="cbox mu">No expansions match.</div>';box.innerHTML=h+credit();
   const qi=$('csq');qi.oninput=()=>{sq=qi.value;const p=qi.selectionStart;home();const n=$('csq');n.focus();try{n.setSelectionRange(p,p)}catch(e){}}}
  box.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(b&&b.classList.contains('srow')){back=window.scrollY;q='';filt='all';openSet(b.dataset.set);return}
+  if(e.target.closest('#cscan')){scanCard();return}
   if(e.target.closest('#cback')){cur=null;home();window.scrollTo(0,back);return}
   const mo=e.target.closest('.mo');if(mo){e.stopPropagation();sheet(cur,mo.dataset.n);return}
   const tp=e.target.closest('.tp');if(tp){const n=tp.dataset.n,k=cur+'|'+n;if(has(cur,n))delete own[k];else own[k]=['o'];saveOwn();refresh();return}
@@ -2504,7 +2506,46 @@ if(!window.Android){(function(){
   o.querySelector('#cvd').onclick=()=>o.remove();draw()}
  /* Settings: show or hide the Cards tab */
  const os=window.openSettings;if(typeof os==='function'){window.openSettings=function(){const r=os.apply(this,arguments);try{const a=document.getElementById('stgm');if(a&&!document.getElementById('stcd')){const l=document.createElement('label');l.className='t';l.style.cssText='display:block;margin:0 0 12px';l.innerHTML='<input type="checkbox" id="stcd"> Show the Cards tab';a.after(l);const cb=l.querySelector('input');cb.checked=!hid();cb.onchange=()=>{ls('gc-nocards',cb.checked?'0':'1');apply()}}}catch(e){}return r};try{$('set').onclick=window.openSettings}catch(e){}}
- window.gcCards={apply,show,own:()=>own};
+ /* ---- Scan a card: read the number/total (e.g. 025/165), narrow to expansions with that official total, then use the printed name and set code to pick. All on-device text + the lists above; no AI call. ---- */
+ const normN=n=>String(n).toUpperCase().replace(/[^A-Z0-9]/g,'').replace(/^([A-Z]*)0+(?=\d)/,'$1');
+ const alnum=t=>String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'');
+ async function resolve(text){
+  const T=String(text||'').toUpperCase(),flat=alnum(text),words=new Set(T.split(/[^A-Z0-9]+/).filter(Boolean)),found=[];
+  const re=/\b([A-Z]{0,3}\d{1,3})\s*[\/\\|]\s*([A-Z]{0,3}\d{1,3})\b/g;let m;
+  while((m=re.exec(T))){const den=+(m[2].replace(/\D/g,''));if(den)found.push({num:normN(m[1]),den})}
+  if(!found.length)return{why:'nonumber',list:[]};
+  await loadIdx();const out=[],seen={};
+  for(const f of found){
+   const sets=IDX.sets.filter(s=>s.off===f.den||s.k===f.den).slice(0,14);
+   const loaded=await Promise.all(sets.map(s=>loadSet(s.id).then(c=>[s,c]).catch(()=>null)));
+   loaded.forEach(x=>{if(!x)return;const s=x[0],c=x[1].find(y=>normN(y.n)===f.num);if(!c||seen[s.id+'|'+c.n])return;seen[s.id+'|'+c.n]=1;
+    let sc=1;if(alnum(c.nm).length>2&&flat.includes(alnum(c.nm)))sc+=3;if(s.ab&&words.has(s.ab.toUpperCase()))sc+=2;if(s.off===f.den)sc+=1;out.push({s,c,sc})})}
+  out.sort((a,b)=>b.sc-a.sc||String(b.s.d).localeCompare(String(a.s.d)));
+  return{why:out.length?'':'nomatch',list:out}}
+ function scanCard(){
+  const andr=window.Android&&typeof Android.scanLabel==='function';let added=0;
+  const o=overlay('<h3 style="margin:0 0 4px">Scan a card</h3><div class="mu" style="font-size:12px;margin:0 0 10px">Take a clear photo of the front of one card. The app reads the number (like 025/165) and the name and finds the expansion for you.</div><div id="csb"></div><div id="csr" class="mu" style="font-size:13px;margin:8px 0" role="status" aria-live="polite"></div><div class="ctl" style="margin:8px 0 6px"><input type="text" id="csm" placeholder="Or type the number, e.g. 025/165" aria-label="Type the card number" style="flex:1;min-width:0"><button type="button" id="csg">Find</button></div><div id="csc"></div><div class="ctl" style="margin-top:8px"><button type="button" id="csd" style="font-weight:600">Done</button></div>');
+  const R=o.querySelector('#csr'),C=o.querySelector('#csc'),B=o.querySelector('#csb');
+  const load=()=>new Promise((res,rej)=>{if(window.Tesseract)return res();const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/tesseract.js/5.1.1/tesseract.min.js';sc.integrity='sha384-GJqSu7vueQ9qN0E9yLPb3Wtpd7OrgK8KmYzC8T1IysG1bcvxvIO4qtYR/D3A991F';sc.crossOrigin='anonymous';sc.onload=res;sc.onerror=()=>rej(new Error('Could not load the text reader. Check your internet connection.'));document.head.appendChild(sc)});
+  const chosen=(s,c)=>{const k=s.id+'|'+c.n,vs=c.v&&c.v.length?c.v:['o'];let pick=(own[k]||[]).slice();
+   C.innerHTML='<div style="display:flex;gap:12px;align-items:flex-start"><img alt="" src="'+esc(IMG+s.s+'/'+s.id+'/'+c.n+'/low.webp')+'" onerror="this.style.visibility=\'hidden\'" style="width:96px;border-radius:6px;flex:none"><div style="min-width:0"><b>'+esc(c.nm)+'</b><div class="mu" style="font-size:12px">#'+esc(c.n)+' · '+esc(s.nm)+(c.r&&c.r!=='None'?' · '+esc(c.r):'')+'</div><div id="csv" style="margin-top:8px"></div></div></div><div class="ctl" style="margin-top:10px"><button type="button" id="csa" style="font-weight:600">Add to collection</button><button type="button" id="csn">Scan next</button></div>';
+   const draw=()=>{C.querySelector('#csv').innerHTML=(vs[0]==='o'?'':'<div class="mu" style="font-size:12px;margin:0 0 4px">Version</div>')+vs.map(v=>{const on=pick.indexOf(v)>=0;return '<button type="button" class="cvb'+(on?' on':'')+'" data-v="'+esc(v)+'" aria-pressed="'+on+'">'+(on?'✓ ':'')+esc(v==='o'?'Owned':vlabel(v))+'</button>'}).join('')};
+   if(!pick.length&&vs.length===1)pick=[vs[0]];draw();
+   C.querySelector('#csv').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=b.dataset.v,i=pick.indexOf(v);if(i>=0)pick.splice(i,1);else pick.push(v);draw()};
+   C.querySelector('#csa').onclick=()=>{if(!pick.length){R.textContent='Pick the version you have first.';return}own[k]=pick;saveOwn();added++;R.textContent='Added '+c.nm+' to '+s.nm+'.';C.innerHTML='';if(sset&&cur)refresh()};
+   C.querySelector('#csn').onclick=()=>{C.innerHTML='';R.textContent='';if(andr)cam()}};
+  const show=async text=>{R.textContent='Finding the card...';let r;try{r=await resolve(text)}catch(e){R.textContent='Could not load the card lists. Check your connection.';return}
+   if(!r.list.length){R.textContent=r.why==='nonumber'?'Could not find a card number (like 025/165). Try a closer, brighter shot with the bottom of the card in view, or type the number below.':'No card matches that number. Check it and try again.';return}
+   const top=r.list[0],two=r.list[1];if(top.sc>=4&&(!two||top.sc>two.sc)){R.textContent='';return chosen(top.s,top.c)}
+   R.textContent='Which one is yours?';C.innerHTML=r.list.slice(0,6).map((x,i)=>'<button type="button" class="srow" data-i="'+i+'" style="display:flex;gap:10px;align-items:center;text-align:left"><img alt="" src="'+esc(IMG+x.s.s+'/'+x.s.id+'/'+x.c.n+'/low.webp')+'" onerror="this.style.visibility=\'hidden\'" style="width:44px;border-radius:4px;flex:none"><span><b>'+esc(x.c.nm)+'</b><br><span class="mu" style="font-size:12px">#'+esc(x.c.n)+' · '+esc(x.s.nm)+'</span></span></button>').join('');
+   C.onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const x=r.list[+b.dataset.i];C.onclick=null;R.textContent='';chosen(x.s,x.c)}};
+  const cam=()=>{if(andr){R.textContent='Opening the camera...';window.onLabelText=async(t,ok)=>{if(!ok&&!t){R.textContent='No photo taken.';return}if(!t||t.trim().length<3){R.textContent='Could not read any text. Try a closer, brighter shot, or type the number.';return}await show(t)};Android.scanLabel()}};
+  if(andr){B.innerHTML='<button type="button" id="cscam" style="font-weight:600">📷 Take a photo</button>';B.querySelector('#cscam').onclick=cam}
+  else{B.innerHTML='<label class="mu" style="font-size:12px">Photo of the card<input type="file" id="csf" accept="image/*" capture="environment" style="display:block;margin-top:4px;max-width:100%"></label>';B.querySelector('#csf').onchange=async e=>{const f=e.target.files[0];if(!f)return;R.textContent='Loading the text reader (first time takes a moment)...';try{await load();R.textContent='Reading the photo...';const w=await Tesseract.createWorker('eng');const {data}=await w.recognize(f);await w.terminate();await show(data.text)}catch(err){R.textContent=(err&&err.message)||'Scan failed.'}e.target.value=''}}
+  o.querySelector('#csg').onclick=()=>show(o.querySelector('#csm').value);
+  o.querySelector('#csm').onkeydown=e=>{if(e.key==='Enter')show(e.target.value)};
+  o.querySelector('#csd').onclick=()=>{o.remove();if(added){if(cur&&sset)refresh();else if(IDX)home()}}}
+ window.gcCards={apply,show,own:()=>own,resolve,scanCard};
  apply();
 })();
 /* ===== barcode scanning (APK only) ===== */
