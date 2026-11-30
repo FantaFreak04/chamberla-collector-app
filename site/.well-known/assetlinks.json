@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.chamberlacollector.app",
+      "sha256_cert_fingerprints": ["45:B9:42:F0:F6:57:E6:95:2B:2B:0C:7C:2D:57:10:61:86:35:65:DE:19:3D:38:E9:B3:7C:9F:9A:F7:55:26:62"]
+    }
+  }
+]

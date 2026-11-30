@@ -102,6 +102,17 @@ footer a{color:var(--ink)}
 </style>
 </head>
 <body>
+<script>
+/* Friend invite links look like chamberlacollector.com/?add=CODE. The Android app opens them directly; everyone else lands here. */
+(function(){try{var c=new URLSearchParams(location.search).get('add');if(!c||!/^[A-Za-z0-9]{4,8}$/.test(c))return;c=c.toUpperCase();
+document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.setAttribute('role','region');d.setAttribute('aria-label','Friend invite');
+d.style.cssText='background:var(--card);color:var(--ink);border-bottom:2px solid var(--violet);padding:14px 16px;text-align:center;font:16px/1.4 var(--body)';
+var t=document.createElement('div');t.style.marginBottom='10px';t.appendChild(document.createTextNode('You were invited with friend code '));var b=document.createElement('b');b.textContent=c;t.appendChild(b);t.appendChild(document.createTextNode('.'));d.appendChild(t);
+function btn(h,l,p){var a=document.createElement('a');a.href=h;a.textContent=l;a.className='btn '+(p?'p':'s');a.style.margin='4px 6px';a.style.padding='10px 16px';a.style.minHeight='44px';a.style.boxSizing='border-box';return a}
+d.appendChild(btn('https://fantafreak04.github.io/chamberla-collector-app/?add='+encodeURIComponent(c),'Open in your browser',true));
+d.appendChild(btn('https://github.com/FantaFreak04/chamberla-collector-app/releases/tag/latest','Get the Android app',false));
+document.body.insertBefore(d,document.body.firstChild)})}catch(e){}})();
+</script>
 <div class="wrap">
   <header class="top">
     <a class="logo" href="./">Chamberla Collector</a>
