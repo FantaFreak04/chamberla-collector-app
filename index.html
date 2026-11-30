@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><!--gc-build:20261130120557--><meta charset="utf-8"><meta property="og:title" content="Chamberla Collector"><meta property="og:description" content="Track, verify and show off your physical video game collection. Compare with friends."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="description" content="Track, verify and show off your physical video game collection.">
+<!DOCTYPE html><html lang="en"><head><!--gc-build:20261130132321--><meta charset="utf-8"><meta property="og:title" content="Chamberla Collector"><meta property="og:description" content="Track, verify and show off your physical video game collection. Compare with friends."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="description" content="Track, verify and show off your physical video game collection.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chamberla Collector</title>
 <style>
@@ -14,7 +14,7 @@ h1{font-size:20px;margin:4px 0 10px}
 .stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px;box-shadow:0 2px 8px rgba(0,0,0,.28)}
 .mfs{grid-template-columns:repeat(2,1fr)}.stat b{display:block;font-size:18px}.stat span,.mu{color:var(--mu);font-size:12px}
 .ctl{display:flex;gap:8px;flex-wrap:wrap}
-@media (min-width:1000px){body{max-width:1180px;padding:16px 24px 96px}.stats{grid-template-columns:repeat(4,1fr)}.stats:not(.mfs){grid-template-columns:repeat(2,1fr)}html .mdl{max-width:820px;padding:22px}html #tbar{left:50%;right:auto;width:640px;transform:translateX(-50%);border:1px solid var(--bd);border-bottom:0;border-radius:16px 16px 0 0}}
+@media (min-width:1000px){body{max-width:1180px;padding:16px 24px 96px}.stats{grid-template-columns:repeat(4,1fr)}.stats:not(.mfs){grid-template-columns:repeat(2,1fr)}html .mdl,html .mdl-g{max-width:820px;padding:22px}html #tbar{left:50%;right:auto;width:640px;transform:translateX(-50%);border:1px solid var(--bd);border-bottom:0;border-radius:16px 16px 0 0}}
 input[type=search],select{flex:1;min-width:120px;padding:8px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
 label.t{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mu)}
 body.cpg .top,body.cpg #hdrmini,body.cpg #statpanel,body.cpg #list>details:not([open]){display:none!important}body.cpg #list>details[open]{margin-top:4px;scroll-margin-top:64px}body.cpg #list>details[open]>summary .r1>span:first-child::before{content:'\2039  ';font-weight:700}
@@ -59,8 +59,8 @@ button{padding:6px 10px;border-radius:8px;border:1px solid var(--bd);background:
 .gw .cs{display:none}
 .cp{cursor:pointer;font-style:normal;font-weight:600;border:1px solid var(--bd);border-radius:6px;padding:0 6px;margin-left:4px;font-size:13px;color:var(--mu)}
 .gw .cp{display:none}
-.mdl{box-sizing:border-box;min-width:0;overflow-x:hidden;background:var(--bg);color:var(--tx);width:100%;max-width:560px;border-radius:12px;padding:14px;border:1px solid var(--bd)}
-.mdl .row{border-top:1px solid var(--bd)}
+.mdl,.mdl-g{box-sizing:border-box;min-width:0;overflow-x:hidden;background:var(--bg);color:var(--tx);width:100%;max-width:560px;border-radius:12px;padding:14px;border:1px solid var(--bd)}
+.mdl .row,.mdl-g .row{border-top:1px solid var(--bd)}
 .mdl textarea{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px;font:12px/1.4 ui-monospace,Consolas,monospace}
 body.nopx .pr,body.nopx .pxv,body.nopx .r1>span:last-child{display:none!important}
 /* Pixelify Sans and Silkscreen: SIL Open Font License 1.1 */
@@ -117,6 +117,16 @@ details.gpd>summary::-webkit-details-marker{display:none}details.gpd>summary:aft
 @keyframes gcin{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
 @keyframes gcsh{0%{background-position:200% 0}100%{background-position:-200% 0}}
 img{animation:gcin .35s ease both}
+@keyframes gcbf{from{opacity:0}to{opacity:1}}
+@keyframes gcmi{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes gcbo{from{opacity:1}to{opacity:0}}
+@keyframes gcmo{from{opacity:1;transform:none}to{opacity:0;transform:translateY(10px) scale(.99)}}
+@keyframes gcfi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.mdl{animation:gcmi .24s cubic-bezier(.2,.8,.2,1) both}
+.gcxo{animation:gcbo .17s ease forwards!important;pointer-events:none!important}
+.gcxo .mdl-g{animation:gcmo .17s ease forwards}
+.gcfd{animation:gcfi .26s cubic-bezier(.2,.8,.2,1) both}
+.nofx .mdl,.nofx .gcfd{animation:none!important}
 .nofx img,.nofx .ph,.nofx .noart,.nofx details{animation:none!important;transition:none!important}
 .bar i{transition:width .7s cubic-bezier(.2,.8,.2,1)}
 details{transition:box-shadow .2s ease,transform .15s ease,border-color .2s ease}
@@ -373,7 +383,8 @@ function renderGoals(){const el=$('goals');const gs=[...goal].filter(p=>(lists[p
   return '<div class="stat" style="margin-bottom:6px"><b>'+badge(mfOf2(p))+esc(p)+'</b><span>Goal: '+have+' of '+L.length+' · '+miss.length+' left'+cost+'</span><div class="bar"><i style="width:'+(L.length?have/L.length*100:0)+'%"></i></div></div>'}).join('')}
 const mfOf2=n=>/neo geo/i.test(n)?'SNK':/turbografx|pc engine/i.test(n)?'NEC':/^3do/i.test(n)?'3DO':/intellivision/i.test(n)?'Mattel':/colecovision/i.test(n)?'Coleco':/atari/i.test(n)?'Atari':/xbox/i.test(n)?'Xbox':/playstation|psp|vita|ps\d/i.test(n)?'PlayStation':/sega|genesis|dreamcast|saturn|master system|game gear|32x/i.test(n)?'Sega':'Nintendo';
 const BK=['gc-ed','gc-pko','gc-pkd','gc-off','gc-tot','gc-lists','gc-add','gc-wish','gc-goal','gc-cond','gc-man','gc-xtra','gc-xval','gc-upc','gc-own','gc-grid','gc-tiles','gc-tw','gc-sth','gc-mfh','gc-px','gc-fin','gc-sort','gc-ms','gc-undo','gc-adt','gc-recaps','gc-recshow','gc-meta','gc-cg','gc-palerts','gc-evpin','gc-evgo','gc-ver','gc-rivals','gc-d2dx','gc-showtot','gc-set','gc-mini','gc-vh','gc-chh','gc-ph','gc-verm','gc-cards','gc-cwish','gc-cqty','gc-ctrack','gc-cseen','gc-cdone','gc-cver','gc-cfav'];
-function overlay(html){const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;overscroll-behavior:contain;background:rgba(0,0,0,.6);z-index:97;display:flex;align-items:flex-start;justify-content:center;padding:12px;overflow:auto';o.innerHTML='<div class="mdl">'+html+'</div>';o.onclick=e=>{if(e.target===o)o.remove()};document.body.appendChild(o);return o}
+function overlay(html){const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;overscroll-behavior:contain;background:rgba(0,0,0,.6);z-index:97;display:flex;align-items:flex-start;justify-content:center;padding:12px;overflow:auto;animation:gcbf .2s ease both';o.innerHTML='<div class="mdl">'+html+'</div>';o.onclick=e=>{if(e.target===o)o.remove()};document.body.appendChild(o);
+ const rm=o.remove.bind(o);o.remove=function(){try{if(o.isConnected&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches&&!document.documentElement.classList.contains('nofx')&&!document.body.classList.contains('nofx')){const g=o.cloneNode(true);g.removeAttribute('id');g.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));g.querySelectorAll('.mdl').forEach(x=>{x.classList.remove('mdl');x.classList.add('mdl-g')});g.style.animation='';g.className='gcxo';g.setAttribute('aria-hidden','true');g.inert=true;o.before(g);setTimeout(()=>{try{g.remove()}catch(e){}},220)}}catch(e){}rm()};return o}
 function openToolsPanel(){
  const plats=[...new Set([...Object.keys(PRE),...Object.keys(lists)])].sort();
  const o=overlay('<h3 style="margin:0 0 8px">Tools</h3><div class="ctl" id="tt"><button data-t="bk">Backup</button><button data-t="rp">Missing report</button>'+(NOPRICES?'':'<button data-t="up">Upgrades</button>')+'<button data-t="du">Duplicates</button><button data-t="x">Close</button></div><div id="tb" style="margin-top:10px"></div>');
@@ -474,7 +485,7 @@ function openSettings(){const o=overlay('<h3 style="margin:0 0 10px">Settings</h
  const draw=()=>{box.innerHTML=IC.map((c,k)=>'<button data-ic="'+k+'" aria-label="'+c[0]+'" title="'+c[0]+'" style="width:48px;height:48px;padding:0;border-radius:12px;background:#'+c[1]+';border:3px solid '+(k===cur?'var(--ac)':'transparent')+';display:flex;align-items:center;justify-content:center"><span style="display:block;width:16px;height:16px;background:#'+c[2]+';transform:rotate(45deg);border-radius:2px"></span></button>').join('');
   box.querySelectorAll('[data-ic]').forEach(b=>b.onclick=()=>{if(!can){msg.textContent='Changing the app icon needs the latest Android app. Update it from the menu, Check for updates.';return}const k=+b.dataset.ic;try{Android.setIcon(k);cur=k;lss('gc-icon',String(k));msg.textContent=IC[k][0]+' icon set. Your phone may take a few seconds to show it.';draw()}catch(e){msg.textContent='Could not change the icon.'}})};draw();if(!can)msg.textContent='Needs the latest Android app.'}
  o.querySelector('#stcp').checked=!!SET.compact};
- {const bv='20261130120557',vs=$('stver')||o.querySelector('#stver');if(vs){const f=bv.length===14?bv.slice(0,4)+'-'+bv.slice(4,6)+'-'+bv.slice(6,8)+' '+bv.slice(8,10)+':'+bv.slice(10,12)+' UTC':'web';vs.textContent=verLabel()+' · page build '+f+(location.pathname.indexOf('/remote/')>=0?' (downloaded update)':location.pathname.indexOf('/assets/')>=0?' (bundled in app)':'')}}
+ {const bv='20261130132321',vs=$('stver')||o.querySelector('#stver');if(vs){const f=bv.length===14?bv.slice(0,4)+'-'+bv.slice(4,6)+'-'+bv.slice(6,8)+' '+bv.slice(8,10)+':'+bv.slice(10,12)+' UTC':'web';vs.textContent=verLabel()+' · page build '+f+(location.pathname.indexOf('/remote/')>=0?' (downloaded update)':location.pathname.indexOf('/assets/')>=0?' (bundled in app)':'')}}
 
  paint();o.querySelector('#stpn').onclick=()=>{o.remove();openPatch()};const ch=()=>{saveSet();applySet();paint()};
  o.onclick=e=>{const t=e.target;if(t===o){o.remove();return}if(t.dataset.th){SET.theme=t.dataset.th;ch()}else if(t.dataset.ac!==undefined&&t.tagName==='BUTTON'){SET.accent=t.dataset.ac;ch()}else if(t.dataset.fn){SET.font=t.dataset.fn;ch()}else if(t.dataset.sz){SET.size=t.dataset.sz;ch()}else if(t.id==='strs'){SET={theme:'auto',accent:'',size:'M',compact:false,font:'pixel'};ch()}else if(t.id==='stgy'){pickCsv(r=>{o.querySelector('#stgm').textContent=r.err?r.err:'Imported '+r.added+' games ('+r.dup+' already in your collection'+(r.skip?', '+r.skip+' skipped: not owned physical games':'')+').';if(!r.err){render();importSummary(r)}})}else if(t.id==='stsy'){o.remove();openTools()}else if(t.id==='ster'){let a=[];try{a=JSON.parse(localStorage.getItem('gc-errlog')||'[]')}catch(e){}const txt=a.length?a.join('\n'):'No errors recorded.';const q=overlay('<h3 style="margin:0 0 8px">Error log</h3><p class="mu" style="font-size:12px">Send this to support if something breaks. It stays on your device until you copy it.</p><pre style="white-space:pre-wrap;font-size:11px;max-height:50vh;overflow:auto">'+esc(txt)+'</pre><div class="ctl"><button id="ercp">Copy</button><button id="ercl">Clear</button><button id="erdn">Done</button></div>');q.onclick=ev=>{const i=ev.target.id;if(ev.target===q||i==='erdn')q.remove();else if(i==='ercl'){try{localStorage.removeItem('gc-errlog')}catch(e){}q.remove()}else if(i==='ercp'){try{navigator.clipboard.writeText(txt);snack('Copied')}catch(e){}}}}else if(t.id==='stdn')o.remove()};
@@ -1899,7 +1910,8 @@ const PATCH=[
  {d:'Nov 30, 2026',t:'Community prices',i:[
   'New: Community prices. A game page shows a typical price from verified owners, with the range and how many reported. It appears once 5 verified owners have reported.',
   'New: If you own and have verified a game, you can add what you paid and what you got (for example Complete or Sealed). It stays private unless you switch on sharing, and you can change or remove it any time.',
-  'New: The typical price is a median that ignores extreme outliers. Settings has a switch to hide community prices.']},
+  'New: The typical price is a median that ignores extreme outliers. Settings has a switch to hide community prices.',
+  'New: Smoother transitions. Pop-ups fade and slide in and out, and switching between Games and Cards fades. Nothing animates if your device is set to reduce motion.']},
  {d:'Nov 30, 2026',t:'Stay signed in',i:[
   'Fixed: you no longer get signed out after an app update. The app now keeps your newest sign-in instead of using an old copy, and only signs you out if your account really needs it.'
  ]},
@@ -2234,7 +2246,7 @@ function openGame(p,k,title){
   
 +'<div id="gph">'+priceChart(ck,pr)+'</div>'
   +'<div id="gsoc"></div><div id="gxt"></div>'
-  +'<b>Find it online</b><p class="mu" style="margin:2px 0 8px;font-size:12px">Opens a search in your browser. Check the condition and seller before you buy.</p><div>'+L.map(([n,u])=>'<a class="lnk" target="_blank" rel="noopener noreferrer" href="'+u+'">'+n+'</a>').join('')+'</div>'+(own&&!man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gun" data-p="'+esc(p)+'" data-k="'+esc(k)+'" style="margin-top:14px">Remove from my collection</button>':'')+(man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gdel" style="margin-top:14px">Delete this hand-added game</button>':'')+'<small class="mu" style="display:block;margin-top:10px;font-size:10px;opacity:.6">App build 20261130120557</small>');
+  +'<b>Find it online</b><p class="mu" style="margin:2px 0 8px;font-size:12px">Opens a search in your browser. Check the condition and seller before you buy.</p><div>'+L.map(([n,u])=>'<a class="lnk" target="_blank" rel="noopener noreferrer" href="'+u+'">'+n+'</a>').join('')+'</div>'+(own&&!man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gun" data-p="'+esc(p)+'" data-k="'+esc(k)+'" style="margin-top:14px">Remove from my collection</button>':'')+(man.some(m=>m[0]===p&&key(m[1])===k)?'<button class="bt" id="gdel" style="margin-top:14px">Delete this hand-added game</button>':'')+'<small class="mu" style="display:block;margin-top:10px;font-size:10px;opacity:.6">App build 20261130132321</small>');
  o.querySelector('#gx').onclick=()=>o.remove();
  try{window.__gameExtra&&window.__gameExtra(o,p,k,title,ck,own)}catch(e){}try{window.__gameSocial&&window.__gameSocial(o,p,k,title,ck)}catch(e){}
  const d=o.querySelector('#gdesc');
@@ -2575,7 +2587,7 @@ if(!window.Android){(function(){
  const top=document.querySelector('.top');if(!top)return;(document.getElementById('hero')||top).before(sw);$('list').after(box);
  function mode(){return !hid()&&ls('gc-cmode')==='c'?'c':'g'}
  function apply(){{const fm=document.getElementById('fabm'),fb=document.getElementById('fab');if(fm)fm.hidden=true;if(fb)fb.textContent='+'}const h=hid();sw.hidden=h;const c=mode()==='c';document.body.classList.toggle('cardsmode',c);box.hidden=!c;sw.querySelectorAll('button').forEach(b=>{const on=b.dataset.m===(c?'c':'g');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')});if(c)show()}
- sw.onclick=e=>{const b=e.target.closest('button[data-m]');if(!b)return;ls('gc-cmode',b.dataset.m);window.scrollTo(0,0);apply()};
+ sw.onclick=e=>{const b=e.target.closest('button[data-m]');if(!b)return;ls('gc-cmode',b.dataset.m);window.scrollTo(0,0);apply();try{const t=b.dataset.m==='c'?box:$('list');if(t){t.classList.remove('gcfd');void t.offsetWidth;t.classList.add('gcfd')}}catch(x){}};
  async function show(){if(cur)return openSet(cur,1);box.innerHTML='<div class="cbox mu">Loading card lists…</div>';try{await loadIdx()}catch(e){box.innerHTML='<div class="cbox">Could not load the card lists. Check your connection and try again.<div class="ctl" style="margin-top:8px"><button type="button" id="cretry">Try again</button></div></div>';$('cretry').onclick=show;return}home()}
  function credit(){return '<p class="mu" style="font-size:11px;margin:14px 2px 0">Card data and images by TCGdex. Pokémon and its card art belong to The Pokémon Company, Nintendo, Creatures and GAME FREAK. Chamberla Collector is not affiliated with or endorsed by them.</p>'}
  const rowH=(s,T)=>{const x=stat(s),p=s.off?Math.min(100,Math.round(x.a/s.off*100)):0;return '<button type="button" class="srow" data-set="'+esc(s.id)+'" aria-label="'+esc(s.nm+', '+x.a+' of '+s.off+' owned')+'"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span style="display:flex;align-items:center;gap:9px;min-width:0"><b>'+(T.indexOf(s.id)>=0?'★ ':'')+esc(s.nm)+'</b></span><span class="mu" style="font-size:12px;white-space:nowrap">'+x.a+' / '+s.off+(x.x?' +'+x.x:'')+'</span></div><div class="mu" style="font-size:11px">'+esc(s.ab?s.ab+' · ':'')+String(s.d||'').slice(0,4)+'</div><div class="cbar"><i style="width:'+p+'%"></i></div></button>'};
