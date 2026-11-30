@@ -76,6 +76,9 @@ public class NotifyJob extends JobService {
         String url = s.getString("url"), key = s.getString("key"), uid = s.getString("uid");
         long now = System.currentTimeMillis() / 1000;
         if (s.optLong("exp", 0) - 60 < now) {
+            // Refresh tokens are single-use. While the app is open it refreshes its own sign-in, so do not
+            // spend the shared token here: that would leave the app holding a used-up copy.
+            if (MainActivity.fg) return;
             String[] r = http("POST", url + "/auth/v1/token?grant_type=refresh_token", key, null,
                     new JSONObject().put("refresh_token", s.getString("rt")).toString());
             if (!r[0].equals("200")) return;
@@ -83,6 +86,8 @@ public class NotifyJob extends JobService {
             s.put("at", j.getString("access_token"));
             s.put("rt", j.getString("refresh_token"));
             s.put("exp", j.has("expires_at") ? j.getLong("expires_at") : now + j.optLong("expires_in", 3600));
+            // If the app saved a newer session while we were refreshing, keep the app's copy.
+            if (!sp.getString("s", "").equals(raw)) return;
             sp.edit().putString("s", s.toString()).apply();
         }
         String at = s.getString("at");
