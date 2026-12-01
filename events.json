@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29",
- "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com",
+ "updated": "2026-12-01",
+ "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show",
  "events": [
   {
    "n": "DerpyCon 2026",
@@ -208,6 +208,15 @@
    "src": "conventiongrid.com"
   },
   {
+   "n": "Pokémon Las Vegas Regional Championships",
+   "c": "Las Vegas, NV",
+   "s": "2026-12-04",
+   "e": "2026-12-06",
+   "u": "https://serebii.net/playpokemon/2027/lasvegasregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "Singapore Comic Con 2026",
    "c": "Singapore",
    "s": "2026-12-04",
@@ -273,6 +282,15 @@
    "e": "2026-12-13",
    "u": "https://fancons.com/events/info/29032/anime-405-2026",
    "src": "fancons.com"
+  },
+  {
+   "n": "Carolina Card Fest",
+   "c": "Spartanburg, SC",
+   "s": "2026-12-12",
+   "e": "2026-12-12",
+   "u": "https://www.treasurehunter.show/show/carolina-card-fest-spartanburg-sc-2026-12-12-1774322917653",
+   "src": "treasurehunter.show",
+   "t": 1
   },
   {
    "n": "Ocean City Comic Con 2026",
@@ -376,12 +394,30 @@
    "k": 1
   },
   {
+   "n": "Pokémon Atlanta Regional Championships",
+   "c": "Atlanta, GA",
+   "s": "2027-01-15",
+   "e": "2027-01-17",
+   "u": "https://serebii.net/playpokemon/2027/atlantaregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "MegaCon Live Dublin 2027",
    "c": "Dublin, Ireland",
    "s": "2027-01-16",
    "e": "2027-01-17",
    "u": "https://www.thepopverse.com/comic-conventions-cons-con-near-me-nycc-san-diego-anime-tickets",
    "src": "thepopverse.com"
+  },
+  {
+   "n": "Miami TCG Convention",
+   "c": "Miami, FL",
+   "s": "2027-01-16",
+   "e": "2027-01-17",
+   "u": "https://www.miamitcgconvention.com/",
+   "src": "cardpulse.club",
+   "t": 1
   },
   {
    "n": "Nebraska Anime-Fest 2027",
@@ -392,6 +428,24 @@
    "src": "fancons.com"
   },
   {
+   "n": "Pokémon Sydney Regional Championships",
+   "c": "Sydney, Australia",
+   "s": "2027-01-16",
+   "e": "2027-01-17",
+   "u": "https://serebii.net/playpokemon/2027/sydneyregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
+   "n": "The TCG National Convention",
+   "c": "Dallas, TX",
+   "s": "2027-01-20",
+   "e": "2027-01-24",
+   "u": "https://www.thetcgnational.com/event-details/the-tcg-national-convention/form",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "Taipei Game Show 2027",
    "c": "Taipei, Taiwan",
    "s": "2027-01-21",
@@ -400,12 +454,30 @@
    "src": "invenglobal.com"
   },
   {
+   "n": "Dortmund Card Show 2027",
+   "c": "Dortmund, Germany",
+   "s": "2027-01-23",
+   "e": "2027-01-23",
+   "u": "https://dortmundcardshow.com/",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "MegaCon Live London 2027",
    "c": "London, UK",
    "s": "2027-01-23",
    "e": "2027-01-24",
    "u": "https://www.thepopverse.com/comic-conventions-cons-con-near-me-nycc-san-diego-anime-tickets",
    "src": "thepopverse.com"
+  },
+  {
+   "n": "Pokémon Mérida Regional Championships",
+   "c": "Mérida, Mexico",
+   "s": "2027-01-23",
+   "e": "2027-01-24",
+   "u": "https://serebii.net/playpokemon/2027/meridaregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "Game-itoba 2027",
@@ -425,6 +497,24 @@
    "v": "Aintree Racecourse, Ormskirk Road, Aintree L9 5AS, UK"
   },
   {
+   "n": "Pokémon Auckland Special Event",
+   "c": "Auckland, New Zealand",
+   "s": "2027-01-30",
+   "e": "2027-01-31",
+   "u": "https://serebii.net/playpokemon/2027/aucklandspecialevent.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
+   "n": "Pokémon Birmingham Regional Championships",
+   "c": "Birmingham, UK",
+   "s": "2027-01-30",
+   "e": "2027-01-31",
+   "u": "https://serebii.net/playpokemon/2027/birminghamregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "Birmingham Anime & Gaming Con 2027",
    "c": "Birmingham, UK",
    "s": "2027-02-06",
@@ -439,6 +529,15 @@
    "e": "2027-02-07",
    "u": "https://fancons.com/events/info/29257/calcomiccon-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Pokémon Seattle Regional Championships",
+   "c": "Seattle, WA",
+   "s": "2027-02-06",
+   "e": "2027-02-07",
+   "u": "https://serebii.net/playpokemon/2027/seattleregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "Leeds Gaming Market 2027",
@@ -484,6 +583,15 @@
    "u": "https://www.thepopverse.com/comic-conventions-cons-con-near-me-nycc-san-diego-anime-tickets",
    "src": "thepopverse.com",
    "v": "Novotel London West, 1 Shortlands, London W6 8DR, UK"
+  },
+  {
+   "n": "Pokémon Europe International Championships",
+   "c": "London, UK",
+   "s": "2027-02-19",
+   "e": "2027-02-21",
+   "u": "https://serebii.net/playpokemon/2027/europeinternationalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "gamescom LAN 2027",
@@ -543,6 +651,33 @@
    "f": 1
   },
   {
+   "n": "Pokémon San Antonio Regional Championships",
+   "c": "San Antonio, TX",
+   "s": "2027-02-27",
+   "e": "2027-02-28",
+   "u": "https://serebii.net/playpokemon/2027/sanantonioregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
+   "n": "Pokémon Santiago Regional Championships",
+   "c": "Santiago, Chile",
+   "s": "2027-02-27",
+   "e": "2027-02-28",
+   "u": "https://serebii.net/playpokemon/2027/santiagoregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
+   "n": "TCG Convention 2027 Spring Break Edition",
+   "c": "Munich, Germany",
+   "s": "2027-02-27",
+   "e": "2027-02-28",
+   "u": "https://tcgermany.de/messe-muenchen",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "Bolton Gaming Market 2027",
    "c": "Bolton, UK",
    "s": "2027-02-28",
@@ -583,6 +718,15 @@
    "e": "2027-03-07",
    "u": "https://fancons.com/events/info/28625/dublin-comic-con-spring-edition-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Pokémon Rio de Janeiro Regional Championships",
+   "c": "Rio de Janeiro, Brazil",
+   "s": "2027-03-06",
+   "e": "2027-03-07",
+   "u": "https://serebii.net/playpokemon/2027/riodejaneiroregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "Power Comic Con 2027",
@@ -679,6 +823,16 @@
    "f": 1
   },
   {
+   "n": "Slovenia Card Show 2027",
+   "c": "Ljubljana, Slovenia",
+   "s": "2027-03-20",
+   "e": "2027-03-20",
+   "u": "https://sloveniacardshow.si/",
+   "src": "cardpulse.club",
+   "t": 1,
+   "r": "EU"
+  },
+  {
    "n": "Cardiff Gaming Market 2027",
    "c": "Cardiff, UK",
    "s": "2027-03-21",
@@ -722,6 +876,15 @@
    "src": "conventiongrid.com"
   },
   {
+   "n": "One of One Europe Card Festival",
+   "c": "Rust, Germany",
+   "s": "2027-03-27",
+   "e": "2027-03-28",
+   "u": "https://oneofoneeurope.com/de",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "DreamHack Birmingham",
    "c": "Birmingham, UK",
    "s": "2027-04-02",
@@ -747,6 +910,15 @@
    "src": "fancons.com"
   },
   {
+   "n": "Pokémon Toronto Regional Championships",
+   "c": "Toronto, ON",
+   "s": "2027-04-02",
+   "e": "2027-04-04",
+   "u": "https://serebii.net/playpokemon/2027/torontoregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "Pintastic Pinball & Game Room Expo",
    "c": "Marlborough, MA",
    "s": "2027-04-08",
@@ -764,12 +936,48 @@
    "src": "fancons.com"
   },
   {
+   "n": "Pokémon Lisbon Special Event",
+   "c": "Lisbon, Portugal",
+   "s": "2027-04-10",
+   "e": "2027-04-11",
+   "u": "https://serebii.net/playpokemon/2027/lisbonspecialevent.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
+   "n": "Pokémon Monterrey Regional Championships",
+   "c": "Monterrey, Mexico",
+   "s": "2027-04-10",
+   "e": "2027-04-11",
+   "u": "https://serebii.net/playpokemon/2027/monterreyregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "London Games Festival 2027",
    "c": "London, UK",
    "s": "2027-04-12",
    "e": "2027-04-19",
    "u": "https://www.gamedeveloper.com/press-release/london-games-festival-locks-dates-and-new-venue-for-2027",
    "src": "gamedeveloper.com"
+  },
+  {
+   "n": "London Card Show XL 2027",
+   "c": "London, UK",
+   "s": "2027-04-16",
+   "e": "2027-04-18",
+   "u": "https://londoncardshow.co.uk/",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
+   "n": "Pokémon Milwaukee Regional Championships",
+   "c": "Milwaukee, WI",
+   "s": "2027-04-16",
+   "e": "2027-04-18",
+   "u": "https://serebii.net/playpokemon/2027/milwaukeeregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "Retro Expo 2027",
@@ -836,6 +1044,15 @@
    "k": 1
   },
   {
+   "n": "Nordic Card Show x Gamebox Festival 2027",
+   "c": "Herning, Denmark",
+   "s": "2027-04-23",
+   "e": "2027-04-25",
+   "u": "https://www.gameboxfestival.com/activities/nordic-card-show",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "Comic Con Cape Town 2027",
    "c": "Cape Town, South Africa",
    "s": "2027-04-24",
@@ -843,6 +1060,15 @@
    "u": "https://comicconafrica.co.za/",
    "src": "official site",
    "v": "CTICC, 1 Lower Long Street, Cape Town, South Africa"
+  },
+  {
+   "n": "Pokémon Lima Special Event",
+   "c": "Lima, Peru",
+   "s": "2027-04-24",
+   "e": "2027-04-25",
+   "u": "https://serebii.net/playpokemon/2027/limaspecialevent.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "RetroGamesCon München",
@@ -861,6 +1087,24 @@
    "e": "2027-05-02",
    "u": "https://conventiongrid.com/shows/c2e2-chicago-comic-and-entertainment/2027/chicago/",
    "src": "conventiongrid.com"
+  },
+  {
+   "n": "Pokémon Porto Alegre Regional Championships",
+   "c": "Porto Alegre, Brazil",
+   "s": "2027-05-08",
+   "e": "2027-05-09",
+   "u": "https://serebii.net/playpokemon/2027/portoalegreregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
+   "n": "Pokémon Prague Regional Championships",
+   "c": "Prague, Czechia",
+   "s": "2027-05-08",
+   "e": "2027-05-09",
+   "u": "https://serebii.net/playpokemon/2027/pragueregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "RetroGamesCon Mainz 2027",
@@ -908,12 +1152,30 @@
    "src": "reverbinc.com"
   },
   {
+   "n": "Cardvention VI",
+   "c": "Karlsruhe, Germany",
+   "s": "2027-05-22",
+   "e": "2027-05-22",
+   "u": "https://gs-grading.com/en-en/pages/cardvention6",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "Comic Con Revolution 2027",
    "c": "Ontario, CA",
    "s": "2027-05-22",
    "e": "2027-05-23",
    "u": "https://fancons.com/events/info/28604/comic-con-revolution-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Pokémon Utrecht Regional Championships",
+   "c": "Utrecht, Netherlands",
+   "s": "2027-05-22",
+   "e": "2027-05-23",
+   "u": "https://serebii.net/playpokemon/2027/utrechtregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "TwitchCon Berlin",
@@ -948,6 +1210,15 @@
    "src": "fancons.com"
   },
   {
+   "n": "Pokémon San Diego Regional Championships",
+   "c": "San Diego, CA",
+   "s": "2027-05-28",
+   "e": "2027-05-30",
+   "u": "https://serebii.net/playpokemon/2027/sandiegoregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "Thy Geekdom Con 2027",
    "c": "Oaks, PA",
    "s": "2027-05-28",
@@ -966,6 +1237,24 @@
    "k": 1
   },
   {
+   "n": "Nordic Card Show x PokeKon",
+   "c": "Roskilde, Denmark",
+   "s": "2027-05-29",
+   "e": "2027-05-30",
+   "u": "https://nordiccardshow.dk/event/nordic-card-show-x-pokekon-2027-may/",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
+   "n": "Pokémon Melbourne Regional Championships",
+   "c": "Melbourne, Australia",
+   "s": "2027-05-29",
+   "e": "2027-05-30",
+   "u": "https://serebii.net/playpokemon/2027/melbourneregionalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "Summer Game Fest 2027",
    "c": "Online · Los Angeles",
    "s": "2027-06-04",
@@ -977,12 +1266,30 @@
    "f": 1
   },
   {
+   "n": "CardMadness Frankfurt 2027",
+   "c": "Frankfurt, Germany",
+   "s": "2027-06-05",
+   "e": "2027-06-06",
+   "u": "https://cardmadness.eu/",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "Lehigh Valley Comic Convention 2027",
    "c": "Allentown, PA",
    "s": "2027-06-05",
    "e": "2027-06-06",
    "u": "https://fancons.com/events/info/28740/lehigh-valley-comic-convention-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Pokémon Bologna Special Event",
+   "c": "Bologna, Italy",
+   "s": "2027-06-05",
+   "e": "2027-06-06",
+   "u": "https://serebii.net/playpokemon/2027/bolognaspecialevent.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "RetroFest UK 2027",
@@ -1066,6 +1373,15 @@
    "o": 1
   },
   {
+   "n": "Pokémon North America International Championships",
+   "c": "New Orleans, LA",
+   "s": "2027-06-18",
+   "e": "2027-06-20",
+   "u": "https://serebii.net/playpokemon/2027/northamericainternationalchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
    "n": "PAX Unplugged Houston 2027",
    "c": "Houston, TX",
    "s": "2027-06-25",
@@ -1114,6 +1430,15 @@
    "u": "https://www.eventbrite.co.uk/e/glasgow-anime-gaming-con-2027-tickets-2002643958991",
    "src": "eventbrite.co.uk",
    "v": "Glasgow Doubletree by Hilton, 36 Cambridge Street, Glasgow G2 3HN, UK"
+  },
+  {
+   "n": "Collector Universe 2027 Essen",
+   "c": "Essen, Germany",
+   "s": "2027-07-10",
+   "e": "2027-07-11",
+   "u": "https://collector-universe.com/besucher/",
+   "src": "cardpulse.club",
+   "t": 1
   },
   {
    "n": "Retro Matsuri 2027",
@@ -1199,6 +1524,15 @@
    "v": "Crowne Plaza Belfast, 117 Milltown Road, Belfast BT8 7XP, UK"
   },
   {
+   "n": "The National Sports Collectors Convention 2027",
+   "c": "Rosemont, IL",
+   "s": "2027-07-28",
+   "e": "2027-08-01",
+   "u": "https://www.nsccshow.com/future-events",
+   "src": "cardpulse.club",
+   "t": 1
+  },
+  {
    "n": "Southeast Game Exchange",
    "c": "Greenville, SC",
    "s": "2027-07-30",
@@ -1227,6 +1561,15 @@
    "v": "Cradle of Aviation Museum, 1 Davis Ave, Garden City, NY",
    "b": 1,
    "k": 1
+  },
+  {
+   "n": "Pokémon World Championships",
+   "c": "Singapore",
+   "s": "2027-08-13",
+   "e": "2027-08-15",
+   "u": "https://serebii.net/playpokemon/2027/worldchampionships.shtml",
+   "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
   },
   {
    "n": "Anime Wonder Texas 2027",
