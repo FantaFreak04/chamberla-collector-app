@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01",
- "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show",
+ "updated": "2026-12-03",
+ "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show, gematsu.com",
  "events": [
   {
    "n": "DerpyCon 2026",
@@ -144,6 +144,28 @@
    "src": "thepopverse.com"
   },
   {
+   "n": "Devolver Direct: Volvy's Game Factory",
+   "c": "Online",
+   "s": "2026-12-03",
+   "e": "2026-12-03",
+   "u": "https://www.devolverdigital.com/",
+   "src": "official announcement (via gematsu.com)",
+   "o": 1,
+   "at": "2026-12-03T22:00:00Z",
+   "w": "https://www.youtube.com/watch?v=IcU-SkrF_Qw"
+  },
+  {
+   "n": "PC Gaming Show 2026: Most Wanted",
+   "c": "Online",
+   "s": "2026-12-03",
+   "e": "2026-12-03",
+   "u": "https://www.pcgamingshow.com",
+   "src": "official announcement (via gematsu.com)",
+   "o": 1,
+   "at": "2026-12-03T20:00:00Z",
+   "w": "https://www.youtube.com/watch?v=FwNqxXW4byY"
+  },
+  {
    "n": "Playtopia Festival 2026",
    "c": "Cape Town, South Africa",
    "s": "2026-12-03",
@@ -225,12 +247,34 @@
    "src": "fancons.com"
   },
   {
+   "n": "Wholesome Snack 2026",
+   "c": "Online",
+   "s": "2026-12-05",
+   "e": "2026-12-05",
+   "u": "https://www.gematsu.com/event/wholesome-snack-2026",
+   "src": "official announcement (via gematsu.com)",
+   "o": 1,
+   "at": "2026-12-05T17:00:00Z",
+   "w": "https://www.twitch.tv/wholesome_games"
+  },
+  {
    "n": "Africa Games Week 2026",
    "c": "Cape Town, South Africa",
    "s": "2026-12-06",
    "e": "2026-12-08",
    "u": "https://www.pocketgamer.biz/events/",
    "src": "pocketgamer.biz"
+  },
+  {
+   "n": "Day of the Devs: The Game Awards 2026 Edition",
+   "c": "Online",
+   "s": "2026-12-09",
+   "e": "2026-12-09",
+   "u": "https://www.dayofthedevs.org/showcases/day-of-the-devs-the-game-awards-digital-showcase-2026",
+   "src": "official announcement",
+   "o": 1,
+   "at": "2026-12-09T18:00:00Z",
+   "w": "https://www.youtube.com/watch?v=UdP8xazmBFw"
   },
   {
    "n": "The Game Awards 2026",
@@ -241,7 +285,8 @@
    "o": 1,
    "u": "https://thegameawards.com",
    "src": "official announcement",
-   "f": 1
+   "f": 1,
+   "w": "https://www.youtube.com/@thegameawards"
   },
   {
    "n": "Miryokucon 2026",
@@ -358,6 +403,16 @@
    "e": "2027-01-10",
    "u": "https://fancons.com/events/info/29154/galaxycon-raleigh-winter-edition-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "New Year, New Games 2027 Showcase (Insider Gaming)",
+   "c": "Online",
+   "s": "2027-01-14",
+   "e": "2027-01-14",
+   "u": "https://insider-gaming.com/new-year-new-games-2027-showcase/",
+   "src": "official announcement (Insider Gaming)",
+   "o": 1,
+   "at": "2027-01-14T20:00:00Z"
   },
   {
    "n": "EVO Singapore 2027",
