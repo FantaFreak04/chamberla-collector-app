@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-10",
  "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show, gematsu.com",
  "events": [
   {
@@ -125,15 +125,6 @@
    "src": "vgeevents.com",
    "v": "Brangwyn Hall, Guildhall Rd S, Swansea SA1 4PE, UK",
    "k": 1
-  },
-  {
-   "n": "INDIE Live Expo Winter 2026",
-   "c": "Online",
-   "s": "2026-12-01",
-   "e": "2026-12-01",
-   "u": "https://indie.live-expo.games/en/27421/",
-   "src": "official announcement",
-   "o": 1
   },
   {
    "n": "CCXP 2026",
@@ -1617,6 +1608,16 @@
    "e": "2027-08-15",
    "u": "https://fancons.com/events/info/29173/anime-wonder-texas-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "gamescom Opening Night Live 2027",
+   "c": "Online",
+   "s": "2027-08-24",
+   "e": "2027-08-24",
+   "u": "https://www.gamescom.global/en/info/exhibitors/shows-and-events/gamescom-opening-night-live",
+   "src": "official gamescom announcement (via invenglobal.com)",
+   "o": 1,
+   "f": 1
   },
   {
    "n": "Gamescom",
