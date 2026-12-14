@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show, gematsu.com",
  "events": [
   {
@@ -135,28 +135,6 @@
    "src": "thepopverse.com"
   },
   {
-   "n": "Devolver Direct: Volvy's Game Factory",
-   "c": "Online",
-   "s": "2026-12-03",
-   "e": "2026-12-03",
-   "u": "https://www.devolverdigital.com/",
-   "src": "official announcement (via gematsu.com)",
-   "o": 1,
-   "at": "2026-12-03T22:00:00Z",
-   "w": "https://www.youtube.com/watch?v=IcU-SkrF_Qw"
-  },
-  {
-   "n": "PC Gaming Show 2026: Most Wanted",
-   "c": "Online",
-   "s": "2026-12-03",
-   "e": "2026-12-03",
-   "u": "https://www.pcgamingshow.com",
-   "src": "official announcement (via gematsu.com)",
-   "o": 1,
-   "at": "2026-12-03T20:00:00Z",
-   "w": "https://www.youtube.com/watch?v=FwNqxXW4byY"
-  },
-  {
    "n": "Playtopia Festival 2026",
    "c": "Cape Town, South Africa",
    "s": "2026-12-03",
@@ -236,17 +214,6 @@
    "e": "2026-12-06",
    "u": "https://fancons.com/events/info/29132/vancouver-game-expo-2026",
    "src": "fancons.com"
-  },
-  {
-   "n": "Wholesome Snack 2026",
-   "c": "Online",
-   "s": "2026-12-05",
-   "e": "2026-12-05",
-   "u": "https://www.gematsu.com/event/wholesome-snack-2026",
-   "src": "official announcement (via gematsu.com)",
-   "o": 1,
-   "at": "2026-12-05T17:00:00Z",
-   "w": "https://www.twitch.tv/wholesome_games"
   },
   {
    "n": "Africa Games Week 2026",
