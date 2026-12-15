@@ -1,65 +1,7 @@
 {
- "updated": "2026-12-14",
- "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show, gematsu.com",
+ "updated": "2026-12-15",
+ "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show, gematsu.com, texaspinball.com, collectaconusa.com, insidepitchpromo.com, thecardshowuk.co.uk, treasurecon.com.au, replayevents.com, pokekon.com organizer and ticketing pages, other organizer sites",
  "events": [
-  {
-   "n": "DerpyCon 2026",
-   "c": "New Brunswick, NJ",
-   "s": "2026-10-30",
-   "e": "2026-11-01",
-   "u": "https://fancons.com/events/info/27303/derpycon-2026",
-   "src": "fancons.com"
-  },
-  {
-   "n": "Sac Gamers Expo 2026",
-   "c": "Sacramento, CA",
-   "s": "2026-10-31",
-   "e": "2026-11-01",
-   "u": "https://fancons.com/events/info/29005/sac-gamers-expo-2026",
-   "src": "fancons.com"
-  },
-  {
-   "n": "The Penti-Con 2026",
-   "c": "Penticton, BC",
-   "s": "2026-10-31",
-   "e": "2026-11-01",
-   "u": "https://fancons.com/events/info/28914/the-penti-con-2026",
-   "src": "fancons.com"
-  },
-  {
-   "n": "Tiger Con 2026",
-   "c": "Valdosta, GA",
-   "s": "2026-10-31",
-   "e": "2026-11-01",
-   "u": "https://fancons.com/events/info/28259/tiger-con-2026",
-   "src": "fancons.com"
-  },
-  {
-   "n": "1UpState 2026",
-   "c": "Albany, NY",
-   "s": "2026-11-07",
-   "e": "2026-11-07",
-   "u": "https://fancons.com/events/info/29136/1upstate-2026",
-   "src": "fancons.com"
-  },
-  {
-   "n": "ChiTAG (Chicago Toy & Game Fair)",
-   "c": "Rosemont, IL",
-   "s": "2026-11-07",
-   "e": "2026-11-08",
-   "u": "https://conventiongrid.com/shows/chitag/2026/rosemont/",
-   "src": "conventiongrid.com"
-  },
-  {
-   "n": "Detroit Retro Gaming Show 2026",
-   "c": "Southfield, MI",
-   "s": "2026-11-07",
-   "e": "2026-11-07",
-   "u": "https://www.detroitretrogamingshow.com/",
-   "src": "official site",
-   "b": 1,
-   "k": 1
-  },
   {
    "n": "Houston Arcade Expo 2026",
    "c": "Houston, TX",
@@ -296,6 +238,15 @@
    "src": "fancons.com"
   },
   {
+   "n": "Collect-A-Con Los Angeles (Dec 2026)",
+   "c": "Los Angeles, CA",
+   "s": "2026-12-19",
+   "e": "2026-12-20",
+   "u": "https://collectaconusa.com/losangeles2/",
+   "src": "collectaconusa.com",
+   "t": 1
+  },
+  {
    "n": "Comic Fiesta 2026",
    "c": "Kuala Lumpur, Malaysia",
    "s": "2026-12-19",
@@ -318,6 +269,35 @@
    "e": "2026-12-20",
    "u": "https://fancons.com/events/info/29229/winter-gaming-festival-2026",
    "src": "fancons.com"
+  },
+  {
+   "n": "TCG-Kon Rogers",
+   "c": "Rogers, AR",
+   "s": "2026-12-26",
+   "e": "2026-12-26",
+   "u": "https://tcgkon.com/rogers/",
+   "src": "tcgkon.com",
+   "t": 1
+  },
+  {
+   "n": "Inside Pitch Raleigh Sports Card & Toy Show (January 2027)",
+   "c": "Raleigh, NC",
+   "s": "2027-01-02",
+   "e": "2027-01-03",
+   "u": "https://www.insidepitchpromo.com/#raleigh-2027-01-02",
+   "src": "insidepitchpromo.com",
+   "v": "Exposition Center, NC State Fairgrounds",
+   "t": 1
+  },
+  {
+   "n": "The Card Show UK Luton (January 2027)",
+   "c": "Luton, UK",
+   "s": "2027-01-02",
+   "e": "2027-01-02",
+   "u": "https://www.eventbrite.co.uk/e/the-card-show-uk-luton-tickets-2003354698833",
+   "src": "thecardshowuk.co.uk",
+   "v": "20 Gipsy Lane, Luton LU1 3JH",
+   "t": 1
   },
   {
    "n": "Awesome Games Done Quick 2027",
@@ -363,6 +343,25 @@
    "src": "fancons.com"
   },
   {
+   "n": "Collect-A-Con Tampa 2027",
+   "c": "Tampa, FL",
+   "s": "2027-01-09",
+   "e": "2027-01-10",
+   "u": "https://collectaconusa.com/tampa/",
+   "src": "collectaconusa.com",
+   "v": "Tampa Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Dallas Card Show (January 2027)",
+   "c": "Allen, TX",
+   "s": "2027-01-14",
+   "e": "2027-01-17",
+   "u": "https://www.dallascardshow.com/dallascardshow",
+   "src": "dallascardshow.com",
+   "t": 1
+  },
+  {
    "n": "New Year, New Games 2027 Showcase (Insider Gaming)",
    "c": "Online",
    "s": "2027-01-14",
@@ -400,6 +399,16 @@
    "t": 2
   },
   {
+   "n": "Legacy Card Promotions Mebane Card Show",
+   "c": "Mebane, NC",
+   "s": "2027-01-16",
+   "e": "2027-01-16",
+   "u": "https://legacycardpromotions.net/",
+   "src": "legacycardpromotions.net",
+   "v": "633 Corregidor Street, Mebane, NC 27302",
+   "t": 1
+  },
+  {
    "n": "MegaCon Live Dublin 2027",
    "c": "Dublin, Ireland",
    "s": "2027-01-16",
@@ -423,6 +432,16 @@
    "e": "2027-01-16",
    "u": "https://fancons.com/events/info/28158/nebraska-anime-fest-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "PokeKon-Fest Montreal 2027",
+   "c": "Montreal, QC",
+   "s": "2027-01-16",
+   "e": "2027-01-16",
+   "u": "https://www.eventbrite.com/e/pokekon-fest-all-pokemon-show-montreal-quebec-tickets-1998217806249",
+   "src": "eventbrite.com",
+   "v": "6500 Chemin de la Côte-de-Liesse, Montréal, QC H4T 1E3",
+   "t": 2
   },
   {
    "n": "Pokémon Sydney Regional Championships",
@@ -460,6 +479,16 @@
    "t": 1
   },
   {
+   "n": "Inside Pitch Hickory Sports Card & Toy Show (January 2027)",
+   "c": "Hickory, NC",
+   "s": "2027-01-23",
+   "e": "2027-01-23",
+   "u": "https://www.insidepitchpromo.com/#hickory-2027-01-23",
+   "src": "insidepitchpromo.com",
+   "v": "Hickory Metro Convention Center",
+   "t": 1
+  },
+  {
    "n": "MegaCon Live London 2027",
    "c": "London, UK",
    "s": "2027-01-23",
@@ -475,6 +504,15 @@
    "u": "https://serebii.net/playpokemon/2027/meridaregionalchampionships.shtml",
    "src": "serebii.net (Play! Pokémon schedule)",
    "t": 2
+  },
+  {
+   "n": "TCG-Kon Milwaukee",
+   "c": "Milwaukee, WI",
+   "s": "2027-01-23",
+   "e": "2027-01-23",
+   "u": "https://tcgkon.com/milwaukee/",
+   "src": "tcgkon.com",
+   "t": 1
   },
   {
    "n": "Game-itoba 2027",
@@ -510,6 +548,46 @@
    "u": "https://serebii.net/playpokemon/2027/birminghamregionalchampionships.shtml",
    "src": "serebii.net (Play! Pokémon schedule)",
    "t": 2
+  },
+  {
+   "n": "RetroGamesCon Wolfenbüttel 2027",
+   "c": "Wolfenbüttel, Germany",
+   "s": "2027-01-30",
+   "e": "2027-01-30",
+   "u": "https://www.messen.de/de/22887/wolfenbuettel/retrogamescon-wolfenbuettel/info",
+   "src": "messen.de",
+   "v": "Lindenhalle, Halberstädter Str. 1, 38300 Wolfenbüttel",
+   "k": 1,
+   "b": 2
+  },
+  {
+   "n": "TCG-Kon Fort Myers",
+   "c": "Fort Myers, FL",
+   "s": "2027-01-31",
+   "e": "2027-01-31",
+   "u": "https://tcgkon.com/fort-myers/",
+   "src": "tcgkon.com",
+   "t": 1
+  },
+  {
+   "n": "The Card Show UK Colchester (January 2027)",
+   "c": "Colchester, UK",
+   "s": "2027-01-31",
+   "e": "2027-01-31",
+   "u": "https://www.eventbrite.co.uk/e/the-card-show-uk-colchester-tickets-2003395900067",
+   "src": "thecardshowuk.co.uk",
+   "v": "Charter Hall, Cowdray Ave, Colchester CO1 1YH",
+   "t": 1
+  },
+  {
+   "n": "Games Done Quick: Back to Black 2027",
+   "c": "Online",
+   "s": "2027-02-04",
+   "e": "2027-02-07",
+   "u": "https://www.gamespress.com/Games-Done-Quick-Reveals-Awesome-Games-Done-Quick-2027-Schedule-Ahead-#back-to-black",
+   "src": "gamespress.com",
+   "o": 1,
+   "w": "https://www.twitch.tv/gamesdonequick"
   },
   {
    "n": "Birmingham Anime & Gaming Con 2027",
@@ -599,6 +677,16 @@
    "src": "reverbinc.com"
   },
   {
+   "n": "Collect-A-Con Atlanta 2027 (Feb)",
+   "c": "Atlanta, GA",
+   "s": "2027-02-20",
+   "e": "2027-02-21",
+   "u": "https://collectaconusa.com/atlanta/",
+   "src": "collectaconusa.com",
+   "v": "Georgia World Congress Center",
+   "t": 1
+  },
+  {
    "n": "Crawley Gaming Market 2027",
    "c": "Crawley, UK",
    "s": "2027-02-20",
@@ -607,15 +695,6 @@
    "src": "eventbrite.co.uk",
    "v": "K2 Crawley, Crawley, UK",
    "k": 1
-  },
-  {
-   "n": "Steam Next Fest: February 2027",
-   "c": "Online",
-   "s": "2027-02-22",
-   "e": "2027-03-01",
-   "u": "https://store.steampowered.com/sale/nextfest",
-   "src": "Steamworks",
-   "o": 1
   },
   {
    "n": "Bristol Video Games Expo 2027",
@@ -628,6 +707,17 @@
    "k": 1
   },
   {
+   "n": "Collectable World Events Gorinchem",
+   "c": "Gorinchem, Netherlands",
+   "s": "2027-02-27",
+   "e": "2027-02-28",
+   "u": "https://collectableworldevents.nl/en/events/event-hall-gorinchem/",
+   "src": "collectableworldevents.nl",
+   "v": "Franklinweg 2, 4207 HZ Gorinchem",
+   "t": 1,
+   "b": 2
+  },
+  {
    "n": "Lake George Games Expo - Winter 2027",
    "c": "Lake George, NY",
    "s": "2027-02-27",
@@ -635,6 +725,16 @@
    "u": "https://fancons.com/events/info/28885/lake-george-games-expo---winter-2027",
    "src": "fancons.com",
    "k": 1
+  },
+  {
+   "n": "Pokémon Johannesburg Special Championships",
+   "c": "Johannesburg, South Africa",
+   "s": "2027-02-27",
+   "e": "2027-02-28",
+   "u": "https://www.cingaesports.co.za/johannesburg-pokemon-special-championships-2027/",
+   "src": "cingaesports.co.za",
+   "v": "The Urban Playground, Rosebank Mall",
+   "t": 2
   },
   {
    "n": "Pokémon Presents (Pokémon Day)",
@@ -675,6 +775,16 @@
    "t": 1
   },
   {
+   "n": "The Charlotte Card Show (Inside Pitch)",
+   "c": "Charlotte, NC",
+   "s": "2027-02-27",
+   "e": "2027-02-28",
+   "u": "https://www.insidepitchpromo.com/#charlotte-2027-02-27",
+   "src": "insidepitchpromo.com",
+   "v": "Park Expo Center",
+   "t": 1
+  },
+  {
    "n": "Bolton Gaming Market 2027",
    "c": "Bolton, UK",
    "s": "2027-02-28",
@@ -685,10 +795,10 @@
    "k": 1
   },
   {
-   "n": "Game Developers Conference (GDC)",
+   "n": "GDC Festival of Gaming (Game Developers Conference)",
    "c": "San Francisco, CA",
    "s": "2027-03-01",
-   "e": "2027-03-05",
+   "e": "2027-03-04",
    "u": "https://conventiongrid.com/shows/gdc/2027/san-francisco/",
    "src": "conventiongrid.com"
   },
@@ -699,6 +809,16 @@
    "e": "2027-03-07",
    "u": "https://www.thepopverse.com/comic-conventions-cons-con-near-me-nycc-san-diego-anime-tickets",
    "src": "thepopverse.com"
+  },
+  {
+   "n": "Upstate Card Show",
+   "c": "Spartanburg, SC",
+   "s": "2027-03-05",
+   "e": "2027-03-06",
+   "u": "https://upstatecardshow.com/",
+   "src": "upstatecardshow.com",
+   "v": "9768 Warren H Abernathy Hwy, Spartanburg, SC",
+   "t": 1
   },
   {
    "n": "ACEcon 2027",
@@ -734,6 +854,16 @@
    "src": "fancons.com"
   },
   {
+   "n": "The Card Show UK London (March 2027)",
+   "c": "London, UK",
+   "s": "2027-03-06",
+   "e": "2027-03-06",
+   "u": "https://www.eventbrite.co.uk/e/the-card-show-uk-london-tickets-2006493545207",
+   "src": "thecardshowuk.co.uk",
+   "v": "Lee Valley VeloPark, Abercrombie Road, London E20 3AB",
+   "t": 1
+  },
+  {
    "n": "CBF Isekai 2027",
    "c": "Macon, GA",
    "s": "2027-03-13",
@@ -750,12 +880,43 @@
    "src": "fancons.com"
   },
   {
+   "n": "Inside Pitch Raleigh Sports Card & Toy Show (March 2027)",
+   "c": "Raleigh, NC",
+   "s": "2027-03-13",
+   "e": "2027-03-14",
+   "u": "https://www.insidepitchpromo.com/#raleigh-2027-03-13",
+   "src": "insidepitchpromo.com",
+   "v": "Kerr Scott Building, NC State Fairgrounds",
+   "t": 1
+  },
+  {
+   "n": "Games Done Quick: Frost Fatales 2027",
+   "c": "Online",
+   "s": "2027-03-14",
+   "e": "2027-03-20",
+   "u": "https://www.gamespress.com/Games-Done-Quick-Reveals-Awesome-Games-Done-Quick-2027-Schedule-Ahead-#frost-fatales",
+   "src": "gamespress.com",
+   "o": 1,
+   "w": "https://www.twitch.tv/gamesdonequick"
+  },
+  {
    "n": "Amusement Expo International",
    "c": "Las Vegas, NV",
    "s": "2027-03-15",
    "e": "2027-03-18",
    "u": "https://conventiongrid.com/shows/amusement-expo-international/2027/las-vegas/",
    "src": "conventiongrid.com"
+  },
+  {
+   "n": "Texas Pinball Festival 2027",
+   "c": "Frisco, TX",
+   "s": "2027-03-17",
+   "e": "2027-03-21",
+   "u": "https://texaspinball.com/",
+   "src": "texaspinball.com",
+   "v": "Frisco Convention Center, 7600 John Q. Hammons Dr., Frisco, TX 75034",
+   "k": 1,
+   "b": 2
   },
   {
    "n": "Augusta Video Gaming Exposition 2027",
@@ -791,6 +952,16 @@
    "src": "fancons.com"
   },
   {
+   "n": "Collect-A-Con Las Vegas 2027",
+   "c": "Las Vegas, NV",
+   "s": "2027-03-20",
+   "e": "2027-03-21",
+   "u": "https://collectaconusa.com/las-vegas/",
+   "src": "collectaconusa.com",
+   "v": "Las Vegas Convention Center",
+   "t": 1
+  },
+  {
    "n": "Crash Bandi-Con 2027",
    "c": "Grapevine, TX",
    "s": "2027-03-20",
@@ -818,6 +989,16 @@
    "o": 1,
    "a": "Spring 2027 (date to be announced)",
    "f": 1
+  },
+  {
+   "n": "PokeKon-Fest Asheville 2027",
+   "c": "Asheville, NC",
+   "s": "2027-03-20",
+   "e": "2027-03-20",
+   "u": "https://www.eventbrite.com/e/pokekon-fest-all-pokemon-show-asheville-north-carolina-2027-tickets-1998695837052",
+   "src": "eventbrite.com",
+   "v": "435 Smokey Park Highway, Asheville, NC 28806",
+   "t": 2
   },
   {
    "n": "Slovenia Card Show 2027",
@@ -873,12 +1054,52 @@
    "src": "conventiongrid.com"
   },
   {
+   "n": "Collect-A-Con New Orleans 2027",
+   "c": "New Orleans, LA",
+   "s": "2027-03-27",
+   "e": "2027-03-28",
+   "u": "https://collectaconusa.com/new-orleans/",
+   "src": "collectaconusa.com",
+   "v": "Ernest N. Morial Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Ireland Card Show Spring Edition 2027",
+   "c": "Dublin, Ireland",
+   "s": "2027-03-27",
+   "e": "2027-03-28",
+   "u": "https://www.eventbrite.ie/e/ireland-card-show-spring-edition-2027-tickets-2004323854604",
+   "src": "eventbrite.ie",
+   "v": "National Basketball Arena, Castletymon Road, D24 N449",
+   "t": 1
+  },
+  {
    "n": "One of One Europe Card Festival",
    "c": "Rust, Germany",
    "s": "2027-03-27",
    "e": "2027-03-28",
    "u": "https://oneofoneeurope.com/de",
    "src": "cardpulse.club",
+   "t": 1
+  },
+  {
+   "n": "PokeKon-Fest Fayetteville 2027",
+   "c": "Fayetteville, NC",
+   "s": "2027-03-27",
+   "e": "2027-03-27",
+   "u": "https://nightout.com/events/v/pokekon-fest-saturday-crown-complex-crown-expo-fayetteville-2027-03-27/tickets",
+   "src": "nightout.com",
+   "v": "1960 Coliseum Drive, Fayetteville, NC 28306",
+   "t": 2
+  },
+  {
+   "n": "The Card Show UK Newcastle (March 2027)",
+   "c": "Newcastle, UK",
+   "s": "2027-03-29",
+   "e": "2027-03-29",
+   "u": "https://thecardshowuk.co.uk/#newcastle-2027-03-29",
+   "src": "thecardshowuk.co.uk",
+   "v": "St James Park, Barrack Road, NE1 4ST",
    "t": 1
   },
   {
@@ -916,6 +1137,26 @@
    "t": 2
   },
   {
+   "n": "Barrie Game Exchange (April 2027)",
+   "c": "Barrie, ON",
+   "s": "2027-04-03",
+   "e": "2027-04-03",
+   "u": "https://www.barriegameexchange.ca/#2027-04-03",
+   "src": "barriegameexchange.ca",
+   "v": "Eastview Arena",
+   "k": 1
+  },
+  {
+   "n": "Collect-A-Con Miami / Fort Lauderdale 2027",
+   "c": "Fort Lauderdale, FL",
+   "s": "2027-04-03",
+   "e": "2027-04-04",
+   "u": "https://collectaconusa.com/miami/",
+   "src": "collectaconusa.com",
+   "v": "Broward County Convention Center",
+   "t": 1
+  },
+  {
    "n": "Pintastic Pinball & Game Room Expo",
    "c": "Marlborough, MA",
    "s": "2027-04-08",
@@ -923,6 +1164,16 @@
    "u": "https://conventiongrid.com/shows/pintastic-pinball-and-game-room-expo/2027/marlborough/",
    "src": "conventiongrid.com",
    "k": 1
+  },
+  {
+   "n": "Collect-A-Con Chicago 2027 (Apr)",
+   "c": "Rosemont, IL",
+   "s": "2027-04-09",
+   "e": "2027-04-11",
+   "u": "https://collectaconusa.com/chicago/",
+   "src": "collectaconusa.com",
+   "v": "Donald E. Stephens Convention Center",
+   "t": 1
   },
   {
    "n": "Concinnity 2027",
@@ -951,6 +1202,17 @@
    "t": 2
   },
   {
+   "n": "RetroGamesCon Heidelberg 2027",
+   "c": "Heidelberg, Germany",
+   "s": "2027-04-10",
+   "e": "2027-04-10",
+   "u": "https://www.messen.de/de/22127/heidelberg/retrogamescon-heidelberg/info",
+   "src": "messen.de",
+   "v": "Bürgerhaus HeidelBERG-Boxberg, Forum 1, 69126 Heidelberg",
+   "k": 1,
+   "b": 2
+  },
+  {
    "n": "London Games Festival 2027",
    "c": "London, UK",
    "s": "2027-04-12",
@@ -974,6 +1236,44 @@
    "e": "2027-04-18",
    "u": "https://serebii.net/playpokemon/2027/milwaukeeregionalchampionships.shtml",
    "src": "serebii.net (Play! Pokémon schedule)",
+   "t": 2
+  },
+  {
+   "n": "Collect-A-Con Dallas Fort Worth 2027",
+   "c": "Fort Worth, TX",
+   "s": "2027-04-17",
+   "e": "2027-04-18",
+   "u": "https://collectaconusa.com/dfw2/",
+   "src": "collectaconusa.com",
+   "v": "Fort Worth Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Hamburg Card Show",
+   "c": "Hamburg, Germany",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "u": "https://hamburgcardshow.com/",
+   "src": "tcgeventgroup.com",
+   "v": "Volksparkstadion",
+   "t": 1
+  },
+  {
+   "n": "NC Sports Con 2027",
+   "c": "Wendell, NC",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "u": "https://ncsportscon.com/",
+   "src": "ncsportscon.com",
+   "t": 1
+  },
+  {
+   "n": "PokeKon-Fest Raleigh-Cary 2027",
+   "c": "Cary, NC",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "u": "https://fancons.com/events/info/29278/pokekon-fest---raleigh-nc-2027",
+   "src": "fancons.com",
    "t": 2
   },
   {
@@ -1041,12 +1341,23 @@
    "k": 1
   },
   {
-   "n": "Nordic Card Show x Gamebox Festival 2027",
-   "c": "Herning, Denmark",
-   "s": "2027-04-23",
+   "n": "Collect-A-Con Los Angeles 2027 (Apr)",
+   "c": "Los Angeles, CA",
+   "s": "2027-04-24",
    "e": "2027-04-25",
-   "u": "https://www.gameboxfestival.com/activities/nordic-card-show",
-   "src": "cardpulse.club",
+   "u": "https://collectaconusa.com/losangeles/",
+   "src": "collectaconusa.com",
+   "v": "Los Angeles Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Collectable World Events Wieze",
+   "c": "Wieze, Belgium",
+   "s": "2027-04-24",
+   "e": "2027-04-25",
+   "u": "https://collectableworldevents.nl/en/events/october-halls-in-wieze/",
+   "src": "collectableworldevents.nl",
+   "v": "Schrovestraat 22A, 9280 Wieze",
    "t": 1
   },
   {
@@ -1057,6 +1368,15 @@
    "u": "https://comicconafrica.co.za/",
    "src": "official site",
    "v": "CTICC, 1 Lower Long Street, Cape Town, South Africa"
+  },
+  {
+   "n": "Nordic Card Show x Gamebox Festival 2027",
+   "c": "Herning, Denmark",
+   "s": "2027-04-24",
+   "e": "2027-04-25",
+   "u": "https://www.gameboxfestival.com/activities/nordic-card-show",
+   "src": "cardpulse.club",
+   "t": 1
   },
   {
    "n": "Pokémon Lima Special Event",
@@ -1078,12 +1398,72 @@
    "k": 1
   },
   {
+   "n": "Nottingham Gaming Market 2027",
+   "c": "Nottingham, UK",
+   "s": "2027-04-25",
+   "e": "2027-04-25",
+   "u": "https://www.replayevents.com/upcoming-shows#nottingham-2027-04-25",
+   "src": "replayevents.com",
+   "v": "Harvey Hadden Sports Centre",
+   "k": 1
+  },
+  {
+   "n": "Sport Card Expo Toronto (Spring 2027)",
+   "c": "Mississauga, ON",
+   "s": "2027-04-29",
+   "e": "2027-05-02",
+   "u": "https://sportcardexpotoronto.com/",
+   "src": "sportcardexpotoronto.com",
+   "v": "6900 Airport Rd, Mississauga, ON L4V 1E8",
+   "t": 1
+  },
+  {
    "n": "C2E2 - Chicago Comic & Entertainment",
    "c": "Chicago, IL",
    "s": "2027-04-30",
    "e": "2027-05-02",
    "u": "https://conventiongrid.com/shows/c2e2-chicago-comic-and-entertainment/2027/chicago/",
    "src": "conventiongrid.com"
+  },
+  {
+   "n": "Milton Keynes Gaming Market 2027",
+   "c": "Milton Keynes, UK",
+   "s": "2027-05-01",
+   "e": "2027-05-01",
+   "u": "https://www.miltonkeynesgamingmarket.com/",
+   "src": "miltonkeynesgamingmarket.com",
+   "v": "Middleton Hall, centre:mk",
+   "k": 1
+  },
+  {
+   "n": "TreasureCon Melbourne 2027",
+   "c": "Melbourne, Australia",
+   "s": "2027-05-01",
+   "e": "2027-05-02",
+   "u": "https://www.treasurecon.com.au/events/#melbourne-2027",
+   "src": "treasurecon.com.au",
+   "v": "Melbourne Convention and Exhibition Centre",
+   "t": 1
+  },
+  {
+   "n": "The Card Show UK Luton (May 2027)",
+   "c": "Luton, UK",
+   "s": "2027-05-02",
+   "e": "2027-05-02",
+   "u": "https://thecardshowuk.co.uk/#luton-2027-05-02",
+   "src": "thecardshowuk.co.uk",
+   "v": "Venue 360",
+   "t": 1
+  },
+  {
+   "n": "Collect-A-Con Detroit 2027",
+   "c": "Detroit, MI",
+   "s": "2027-05-08",
+   "e": "2027-05-09",
+   "u": "https://collectaconusa.com/detroit/",
+   "src": "collectaconusa.com",
+   "v": "Huntington Place",
+   "t": 1
   },
   {
    "n": "Pokémon Porto Alegre Regional Championships",
@@ -1125,12 +1505,43 @@
    "k": 1
   },
   {
+   "n": "TreasureCon Adelaide 2027",
+   "c": "Adelaide, Australia",
+   "s": "2027-05-08",
+   "e": "2027-05-09",
+   "u": "https://www.treasurecon.com.au/events/#adelaide-2027",
+   "src": "treasurecon.com.au",
+   "v": "Adelaide Convention Centre",
+   "t": 1
+  },
+  {
    "n": "Anime Central",
    "c": "Rosemont, IL",
    "s": "2027-05-14",
    "e": "2027-05-16",
    "u": "https://conventiongrid.com/shows/acen-anime-central/2027/rosemont/",
    "src": "conventiongrid.com"
+  },
+  {
+   "n": "Collect-A-Con Phoenix 2027",
+   "c": "Scottsdale, AZ",
+   "s": "2027-05-15",
+   "e": "2027-05-16",
+   "u": "https://collectaconusa.com/phoenix/",
+   "src": "collectaconusa.com",
+   "v": "WestWorld of Scottsdale",
+   "t": 1
+  },
+  {
+   "n": "Birmingham Gaming Market 2027",
+   "c": "Birmingham, UK",
+   "s": "2027-05-16",
+   "e": "2027-05-16",
+   "u": "https://www.birminghamgamingmarket.com/",
+   "src": "birminghamgamingmarket.com",
+   "v": "The New Bingley Hall, Hockley",
+   "k": 1,
+   "b": 2
   },
   {
    "n": "MegaCon Orlando 2027",
@@ -1158,12 +1569,32 @@
    "t": 1
   },
   {
+   "n": "Collect-A-Con San Francisco 2027 (May)",
+   "c": "San Mateo, CA",
+   "s": "2027-05-22",
+   "e": "2027-05-23",
+   "u": "https://collectaconusa.com/san-francisco/",
+   "src": "collectaconusa.com",
+   "v": "San Mateo County Convention Center",
+   "t": 1
+  },
+  {
    "n": "Comic Con Revolution 2027",
    "c": "Ontario, CA",
    "s": "2027-05-22",
    "e": "2027-05-23",
    "u": "https://fancons.com/events/info/28604/comic-con-revolution-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Inside Pitch Hickory Sports Card & Toy Show (May 2027)",
+   "c": "Hickory, NC",
+   "s": "2027-05-22",
+   "e": "2027-05-22",
+   "u": "https://www.insidepitchpromo.com/#hickory-2027-05-22",
+   "src": "insidepitchpromo.com",
+   "v": "Hickory Metro Convention Center",
+   "t": 1
   },
   {
    "n": "Pokémon Utrecht Regional Championships",
@@ -1173,6 +1604,16 @@
    "u": "https://serebii.net/playpokemon/2027/utrechtregionalchampionships.shtml",
    "src": "serebii.net (Play! Pokémon schedule)",
    "t": 2
+  },
+  {
+   "n": "TreasureCon Perth 2027",
+   "c": "Perth, Australia",
+   "s": "2027-05-22",
+   "e": "2027-05-23",
+   "u": "https://www.treasurecon.com.au/events/#perth-2027",
+   "src": "treasurecon.com.au",
+   "v": "Perth Convention & Exhibition Centre",
+   "t": 1
   },
   {
    "n": "TwitchCon Berlin",
@@ -1199,6 +1640,16 @@
    "src": "thepopverse.com"
   },
   {
+   "n": "Card Party San Diego 2027",
+   "c": "San Diego, CA",
+   "s": "2027-05-28",
+   "e": "2027-05-30",
+   "u": "https://www.tixr.com/groups/cardparty/events/card-party-san-diego-2027-gen-5-191248",
+   "src": "card.party",
+   "v": "Gaylord Pacific Resort & Convention Center",
+   "t": 1
+  },
+  {
    "n": "Fan Expo Philadelphia 2027",
    "c": "Philadelphia, PA",
    "s": "2027-05-28",
@@ -1222,6 +1673,17 @@
    "e": "2027-05-30",
    "u": "https://fancons.com/events/info/28688/thy-geekdom-con-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Calgary Game & Collectors Show 2027",
+   "c": "Calgary, AB",
+   "s": "2027-05-29",
+   "e": "2027-05-30",
+   "u": "https://calgarygameshow.com/",
+   "src": "calgarygameshow.com",
+   "v": "Acadia Recreation Complex, 240 90th Ave SE, Calgary, AB T2J 0A3",
+   "k": 1,
+   "b": 2
   },
   {
    "n": "Geek Foire (vintage and retro games)",
@@ -1252,6 +1714,16 @@
    "t": 2
   },
   {
+   "n": "The Card Show UK Colchester (May 2027)",
+   "c": "Colchester, UK",
+   "s": "2027-05-29",
+   "e": "2027-05-29",
+   "u": "https://thecardshowuk.co.uk/#colchester-2027-05-29",
+   "src": "thecardshowuk.co.uk",
+   "v": "Charter Hall",
+   "t": 1
+  },
+  {
    "n": "Summer Game Fest 2027",
    "c": "Online · Los Angeles",
    "s": "2027-06-04",
@@ -1263,12 +1735,32 @@
    "f": 1
   },
   {
+   "n": "UK Games Expo 2027",
+   "c": "Birmingham, UK",
+   "s": "2027-06-04",
+   "e": "2027-06-06",
+   "u": "https://www.ukgamesexpo.co.uk/faqs/",
+   "src": "ukgamesexpo.co.uk",
+   "v": "NEC Birmingham",
+   "b": 1
+  },
+  {
    "n": "CardMadness Frankfurt 2027",
    "c": "Frankfurt, Germany",
    "s": "2027-06-05",
    "e": "2027-06-06",
    "u": "https://cardmadness.eu/",
    "src": "cardpulse.club",
+   "t": 1
+  },
+  {
+   "n": "Collect-A-Con Minneapolis 2027",
+   "c": "Minneapolis, MN",
+   "s": "2027-06-05",
+   "e": "2027-06-06",
+   "u": "https://collectaconusa.com/minneapolis/",
+   "src": "collectaconusa.com",
+   "v": "Minneapolis Convention Center",
    "t": 1
   },
   {
@@ -1289,6 +1781,16 @@
    "t": 2
   },
   {
+   "n": "RetroBarcelona 2027",
+   "c": "L'Hospitalet de Llobregat, Spain",
+   "s": "2027-06-05",
+   "e": "2027-06-06",
+   "u": "https://www.retrobarcelona.org/",
+   "src": "retrobarcelona.org",
+   "v": "La Farga de l'Hospitalet",
+   "k": 1
+  },
+  {
    "n": "RetroFest UK 2027",
    "c": "Swindon, UK",
    "s": "2027-06-05",
@@ -1297,6 +1799,26 @@
    "src": "retrofest.uk",
    "v": "STEAM Museum of the Great Western Railway, Fire Fly Avenue, Swindon SN2 2EY, UK",
    "k": 1
+  },
+  {
+   "n": "Sheffield Gaming Market 2027",
+   "c": "Sheffield, UK",
+   "s": "2027-06-06",
+   "e": "2027-06-06",
+   "u": "https://www.replayevents.com/upcoming-shows#sheffield-2027-06-06",
+   "src": "replayevents.com",
+   "v": "Ponds Forge Leisure Centre",
+   "k": 1
+  },
+  {
+   "n": "The Card Show UK Watford (June 2027)",
+   "c": "Watford, UK",
+   "s": "2027-06-06",
+   "e": "2027-06-06",
+   "u": "https://thecardshowuk.co.uk/#watford-2027-06-06",
+   "src": "thecardshowuk.co.uk",
+   "v": "Vicarage Road",
+   "t": 1
   },
   {
    "n": "Xbox Games Showcase 2027",
@@ -1342,6 +1864,16 @@
    "src": "fancons.com"
   },
   {
+   "n": "CARDConneX 2027",
+   "c": "Ludwigsburg, Germany",
+   "s": "2027-06-12",
+   "e": "2027-06-13",
+   "u": "https://cardconnex.eu/en",
+   "src": "cardconnex.eu",
+   "v": "Stuttgarter Straße 33, 71638 Ludwigsburg",
+   "t": 1
+  },
+  {
    "n": "Portsmouth Anime & Gaming Con 2027",
    "c": "Portsmouth, UK",
    "s": "2027-06-12",
@@ -1367,16 +1899,59 @@
    "e": "2027-06-21",
    "u": "https://store.steampowered.com/sale/nextfest",
    "src": "Steamworks",
-   "o": 1
+   "o": 1,
+   "at": "2027-06-14T17:00:00Z"
+  },
+  {
+   "n": "DreamHack Anaheim 2027",
+   "c": "Anaheim, CA",
+   "s": "2027-06-18",
+   "e": "2027-06-20",
+   "u": "https://dreamhack.com/?p=13377",
+   "src": "dreamhack.com",
+   "v": "Anaheim Convention Center"
   },
   {
    "n": "Pokémon North America International Championships",
-   "c": "New Orleans, LA",
+   "c": "Chicago, IL",
    "s": "2027-06-18",
    "e": "2027-06-20",
    "u": "https://serebii.net/playpokemon/2027/northamericainternationalchampionships.shtml",
    "src": "serebii.net (Play! Pokémon schedule)",
-   "t": 2
+   "t": 2,
+   "v": "McCormick Place, Chicago, IL"
+  },
+  {
+   "n": "Inside Pitch Raleigh Sports Card & Toy Show (June 2027)",
+   "c": "Raleigh, NC",
+   "s": "2027-06-19",
+   "e": "2027-06-20",
+   "u": "https://www.insidepitchpromo.com/#raleigh-2027-06-19",
+   "src": "insidepitchpromo.com",
+   "v": "Exposition Center, NC State Fairgrounds",
+   "t": 1
+  },
+  {
+   "n": "RetCon - The Retro Gaming Festival 2027",
+   "c": "Hayes, UK",
+   "s": "2027-06-19",
+   "e": "2027-06-19",
+   "u": "https://retrodelights.co.uk/events/retcon-retro-gaming-festival/",
+   "src": "retrodelights.co.uk",
+   "v": "Barnhill Community Centre, Ayles Road, Hayes UB4 9HG",
+   "k": 1,
+   "b": 1
+  },
+  {
+   "n": "RetroGamesCon Balingen 2027",
+   "c": "Balingen, Germany",
+   "s": "2027-06-19",
+   "e": "2027-06-19",
+   "u": "https://www.messen.de/de/23691/balingen/retrogamescon-balingen/info",
+   "src": "messen.de",
+   "v": "Volksbankmesse, Auf Stetten 4, 72336 Balingen",
+   "k": 1,
+   "b": 2
   },
   {
    "n": "PAX Unplugged Houston 2027",
@@ -1396,6 +1971,16 @@
    "k": 1
   },
   {
+   "n": "Collect-A-Con Houston 2027 (Jun)",
+   "c": "Houston, TX",
+   "s": "2027-06-26",
+   "e": "2027-06-27",
+   "u": "https://collectaconusa.com/houston/",
+   "src": "collectaconusa.com",
+   "v": "George R. Brown Convention Center",
+   "t": 1
+  },
+  {
    "n": "Anime Expo 2027",
    "c": "Los Angeles, CA",
    "s": "2027-07-02",
@@ -1410,6 +1995,46 @@
    "e": "2027-07-05",
    "u": "https://fancons.com/events/info/28328/fan-expo-denver-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "AVCon 2027",
+   "c": "Adelaide, Australia",
+   "s": "2027-07-03",
+   "e": "2027-07-04",
+   "u": "https://events.humanitix.com/avcon-2027",
+   "src": "humanitix.com",
+   "v": "Adelaide Showground, Goodwood Rd, Wayville SA 5034",
+   "b": 1
+  },
+  {
+   "n": "Collect-A-Con San Antonio 2027",
+   "c": "San Antonio, TX",
+   "s": "2027-07-03",
+   "e": "2027-07-04",
+   "u": "https://collectaconusa.com/san-antonio/",
+   "src": "collectaconusa.com",
+   "v": "Freeman Coliseum and Expo Center",
+   "t": 1
+  },
+  {
+   "n": "The Card Show UK London (July 2027)",
+   "c": "London, UK",
+   "s": "2027-07-03",
+   "e": "2027-07-03",
+   "u": "https://thecardshowuk.co.uk/#london-2027-07-03",
+   "src": "thecardshowuk.co.uk",
+   "v": "Lee Valley VeloPark",
+   "t": 1
+  },
+  {
+   "n": "Australian Pinball Expo 2027",
+   "c": "Adelaide, Australia",
+   "s": "2027-07-08",
+   "e": "2027-07-11",
+   "u": "https://pinballexpo.com.au/",
+   "src": "pinballexpo.com.au",
+   "k": 1,
+   "b": 2
   },
   {
    "n": "Florida Supercon",
@@ -1429,6 +2054,16 @@
    "v": "Glasgow Doubletree by Hilton, 36 Cambridge Street, Glasgow G2 3HN, UK"
   },
   {
+   "n": "Collect-A-Con New Jersey 2027 (Jul)",
+   "c": "Edison, NJ",
+   "s": "2027-07-10",
+   "e": "2027-07-11",
+   "u": "https://collectaconusa.com/newjersey/",
+   "src": "collectaconusa.com",
+   "v": "New Jersey Expo Center",
+   "t": 1
+  },
+  {
    "n": "Collector Universe 2027 Essen",
    "c": "Essen, Germany",
    "s": "2027-07-10",
@@ -1436,6 +2071,16 @@
    "u": "https://collector-universe.com/besucher/",
    "src": "cardpulse.club",
    "t": 1
+  },
+  {
+   "n": "PLAY Expo Glasgow 2027",
+   "c": "Renfrew, UK",
+   "s": "2027-07-10",
+   "e": "2027-07-11",
+   "u": "https://www.replayevents.com/upcoming-shows#play-glasgow-2027-07-10",
+   "src": "replayevents.com",
+   "v": "Braehead Arena",
+   "k": 1
   },
   {
    "n": "Retro Matsuri 2027",
@@ -1492,6 +2137,16 @@
    "k": 1
   },
   {
+   "n": "TreasureCon Sydney 2027",
+   "c": "Sydney, Australia",
+   "s": "2027-07-17",
+   "e": "2027-07-18",
+   "u": "https://www.treasurecon.com.au/events/#sydney-2027",
+   "src": "treasurecon.com.au",
+   "v": "ICC Sydney",
+   "t": 1
+  },
+  {
    "n": "Comic-Con International: San Diego",
    "c": "San Diego, CA",
    "s": "2027-07-22",
@@ -1503,12 +2158,11 @@
    "n": "Classic Game Fest",
    "c": "Austin, TX",
    "s": "2027-07-23",
-   "e": "2027-07-31",
-   "a": "Late July 2027 (dates to be announced)",
-   "u": "https://classicgamefest.com/",
-   "src": "official site, dates approximate",
+   "e": "2027-07-25",
+   "u": "https://classicgamefest.com/cgf-2027-wristbands-on-sale/",
+   "src": "classicgamefest.com",
    "b": 2,
-   "v": "Palmer Events Center, 900 Barton Springs Rd, Austin, TX 78704",
+   "v": "Palmer Events Center, Austin, TX",
    "k": 1
   },
   {
@@ -1519,6 +2173,26 @@
    "u": "https://www.eventbrite.co.uk/e/belfast-anime-gaming-con-2027-tickets-2002645169612",
    "src": "eventbrite.co.uk",
    "v": "Crowne Plaza Belfast, 117 Milltown Road, Belfast BT8 7XP, UK"
+  },
+  {
+   "n": "Collect-A-Con Orlando 2027",
+   "c": "Orlando, FL",
+   "s": "2027-07-24",
+   "e": "2027-07-25",
+   "u": "https://collectaconusa.com/orlando/",
+   "src": "collectaconusa.com",
+   "v": "Orange County Convention Center",
+   "t": 1
+  },
+  {
+   "n": "TreasureCon Brisbane 2027",
+   "c": "Brisbane, Australia",
+   "s": "2027-07-24",
+   "e": "2027-07-25",
+   "u": "https://www.treasurecon.com.au/events/#brisbane-2027",
+   "src": "treasurecon.com.au",
+   "v": "Brisbane Convention & Exhibition Centre",
+   "t": 1
   },
   {
    "n": "The National Sports Collectors Convention 2027",
@@ -1539,6 +2213,44 @@
    "b": 2,
    "v": "Greenville Convention Center, 1 Exposition Dr, Greenville, SC 29607",
    "k": 1
+  },
+  {
+   "n": "Collect-A-Con Cleveland 2027",
+   "c": "Cleveland, OH",
+   "s": "2027-07-31",
+   "e": "2027-08-01",
+   "u": "https://collectaconusa.com/cleveland/",
+   "src": "collectaconusa.com",
+   "v": "Huntington Convention Center of Cleveland",
+   "t": 1
+  },
+  {
+   "n": "TAZPIN 2027 - Tasmanian Pinball Festival",
+   "c": "Prospect Vale, Australia",
+   "s": "2027-07-31",
+   "e": "2027-08-01",
+   "u": "https://tazpin.org/",
+   "src": "tazpin.org",
+   "v": "Country Club Tasmania, Country Club Ave, Prospect Vale TAS 7250",
+   "k": 1
+  },
+  {
+   "n": "The Card Show UK Luton (August 2027)",
+   "c": "Luton, UK",
+   "s": "2027-08-01",
+   "e": "2027-08-01",
+   "u": "https://thecardshowuk.co.uk/#luton-2027-08-01",
+   "src": "thecardshowuk.co.uk",
+   "v": "Venue 360",
+   "t": 1
+  },
+  {
+   "n": "Gen Con 2027",
+   "c": "Indianapolis, IN",
+   "s": "2027-08-05",
+   "e": "2027-08-08",
+   "u": "https://gencon.com/indy",
+   "src": "gencon.com"
   },
   {
    "n": "Animate! Orlando 2027",
@@ -1569,12 +2281,64 @@
    "t": 2
   },
   {
+   "n": "Utah Retro GameXpo 2027",
+   "c": "Layton, UT",
+   "s": "2027-08-13",
+   "e": "2027-08-14",
+   "u": "https://utahretrogamexpo.com/event-passes",
+   "src": "utahretrogamexpo.com",
+   "v": "Davis Conference Center, Layton, UT",
+   "k": 1,
+   "b": 1
+  },
+  {
    "n": "Anime Wonder Texas 2027",
    "c": "Waco, TX",
    "s": "2027-08-14",
    "e": "2027-08-15",
    "u": "https://fancons.com/events/info/29173/anime-wonder-texas-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Barrie Game Exchange (August 2027)",
+   "c": "Barrie, ON",
+   "s": "2027-08-14",
+   "e": "2027-08-14",
+   "u": "https://www.barriegameexchange.ca/#2027-08-14",
+   "src": "barriegameexchange.ca",
+   "v": "East Bayfield Community Centre",
+   "k": 1
+  },
+  {
+   "n": "Collect-A-Con Charlotte 2027",
+   "c": "Charlotte, NC",
+   "s": "2027-08-14",
+   "e": "2027-08-15",
+   "u": "https://collectaconusa.com/charlotte/",
+   "src": "collectaconusa.com",
+   "v": "501 S College St, Charlotte, NC 28202",
+   "t": 1,
+   "b": 2
+  },
+  {
+   "n": "Collect-A-Con Denver 2027",
+   "c": "Denver, CO",
+   "s": "2027-08-21",
+   "e": "2027-08-22",
+   "u": "https://collectaconusa.com/denver/",
+   "src": "collectaconusa.com",
+   "v": "Colorado Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Inside Pitch Hickory Sports Card & Toy Show (August 2027)",
+   "c": "Hickory, NC",
+   "s": "2027-08-21",
+   "e": "2027-08-21",
+   "u": "https://www.insidepitchpromo.com/#hickory-2027-08-21",
+   "src": "insidepitchpromo.com",
+   "v": "Hickory Metro Convention Center",
+   "t": 1
   },
   {
    "n": "gamescom Opening Night Live 2027",
@@ -1611,6 +2375,16 @@
    "src": "fancons.com"
   },
   {
+   "n": "Card Party Orlando 2027",
+   "c": "Kissimmee, FL",
+   "s": "2027-08-27",
+   "e": "2027-08-29",
+   "u": "https://www.tixr.com/groups/cardparty/events/card-party-orlando-2027-gen-5-200573",
+   "src": "card.party",
+   "v": "Gaylord Palms Resort & Convention Center",
+   "t": 1
+  },
+  {
    "n": "Summer London Anime & Gaming Con 2027",
    "c": "London, UK",
    "s": "2027-08-27",
@@ -1628,6 +2402,16 @@
    "src": "fancons.com"
   },
   {
+   "n": "Collect-A-Con Richmond 2027",
+   "c": "Richmond, VA",
+   "s": "2027-08-28",
+   "e": "2027-08-29",
+   "u": "https://collectaconusa.com/richmond/",
+   "src": "collectaconusa.com",
+   "v": "Greater Richmond Convention Center",
+   "t": 1
+  },
+  {
    "n": "Michigan Retro Game Expo",
    "c": "Kalamazoo, MI",
    "s": "2027-08-28",
@@ -1639,6 +2423,45 @@
    "k": 1
   },
   {
+   "n": "RetroGamesCon Soltau 2027",
+   "c": "Soltau, Germany",
+   "s": "2027-08-28",
+   "e": "2027-08-28",
+   "u": "https://www.messen.de/de/22476/soltau/retrogamescon-soltau/info",
+   "src": "messen.de",
+   "v": "Alte Reithalle, Winsener Str. 34g, 29614 Soltau",
+   "k": 1,
+   "b": 2
+  },
+  {
+   "n": "The Card Show UK Colchester (August 2027)",
+   "c": "Colchester, UK",
+   "s": "2027-08-29",
+   "e": "2027-08-29",
+   "u": "https://thecardshowuk.co.uk/#colchester-2027-08-29",
+   "src": "thecardshowuk.co.uk",
+   "v": "Charter Hall",
+   "t": 1
+  },
+  {
+   "n": "The Card Show UK Newcastle (August 2027)",
+   "c": "Newcastle, UK",
+   "s": "2027-08-30",
+   "e": "2027-08-30",
+   "u": "https://thecardshowuk.co.uk/#newcastle-2027-08-30",
+   "src": "thecardshowuk.co.uk",
+   "v": "St James Park",
+   "t": 1
+  },
+  {
+   "n": "Dragon Con 2027",
+   "c": "Atlanta, GA",
+   "s": "2027-09-02",
+   "e": "2027-09-06",
+   "u": "https://www.dragoncon.org/resources/media-pr-resources/pressreleases/",
+   "src": "dragoncon.org"
+  },
+  {
    "n": "PAX West",
    "c": "Seattle, WA",
    "s": "2027-09-03",
@@ -1647,12 +2470,32 @@
    "src": "conventiongrid.com"
   },
   {
+   "n": "The Card Show UK Watford (September 2027)",
+   "c": "Watford, UK",
+   "s": "2027-09-05",
+   "e": "2027-09-05",
+   "u": "https://thecardshowuk.co.uk/#watford-2027-09-05",
+   "src": "thecardshowuk.co.uk",
+   "v": "Vicarage Road",
+   "t": 1
+  },
+  {
    "n": "Rose City Comic Con 2027",
    "c": "Portland, OR",
    "s": "2027-09-10",
    "e": "2027-09-12",
    "u": "https://fancons.com/events/info/29158/rose-city-comic-con-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Collect-A-Con Atlanta 2027 (Sep)",
+   "c": "Atlanta, GA",
+   "s": "2027-09-11",
+   "e": "2027-09-12",
+   "u": "https://collectaconusa.com/atlanta-2/",
+   "src": "collectaconusa.com",
+   "v": "Georgia World Congress Center",
+   "t": 1
   },
   {
    "n": "Summer Birmingham Anime & Gaming Con 2027",
@@ -1672,6 +2515,26 @@
    "src": "conventiongrid.com"
   },
   {
+   "n": "Collect-A-Con Kansas City 2027",
+   "c": "Kansas City, MO",
+   "s": "2027-09-18",
+   "e": "2027-09-19",
+   "u": "https://collectaconusa.com/kansas-city/",
+   "src": "collectaconusa.com",
+   "v": "Kansas City Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Inside Pitch Raleigh Sports Card & Toy Show (September 2027)",
+   "c": "Raleigh, NC",
+   "s": "2027-09-18",
+   "e": "2027-09-19",
+   "u": "https://www.insidepitchpromo.com/#raleigh-2027-09-18",
+   "src": "insidepitchpromo.com",
+   "v": "Kerr Scott Building, NC State Fairgrounds",
+   "t": 1
+  },
+  {
    "n": "Sheffield Anime & Gaming Con 2027",
    "c": "Sheffield, UK",
    "s": "2027-09-18",
@@ -1687,6 +2550,26 @@
    "e": "2027-09-26",
    "u": "https://fancons.com/events/info/29044/ancient-city-con-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Collect-A-Con Los Angeles 2027 (Sep)",
+   "c": "Los Angeles, CA",
+   "s": "2027-09-25",
+   "e": "2027-09-26",
+   "u": "https://collectaconusa.com/#los-angeles-2027-09",
+   "src": "collectaconusa.com",
+   "v": "Los Angeles Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Card Party Nashville 2027",
+   "c": "Nashville, TN",
+   "s": "2027-10-01",
+   "e": "2027-10-03",
+   "u": "https://www.tixr.com/groups/cardparty/events/card-party-nashville-2027-gen-5-200644",
+   "src": "card.party",
+   "v": "Gaylord Opryland Resort & Convention Center",
+   "t": 1
   },
   {
    "n": "Autumn Bristol Anime & Gaming Con 2027",
@@ -1706,6 +2589,27 @@
    "src": "fancons.com"
   },
   {
+   "n": "PLAY Expo Blackpool 2027",
+   "c": "Blackpool, UK",
+   "s": "2027-10-02",
+   "e": "2027-10-03",
+   "u": "https://www.playexpoblackpool.com/",
+   "src": "playexpoblackpool.com",
+   "v": "Norbreck Castle Exhibition Centre",
+   "k": 1,
+   "b": 1
+  },
+  {
+   "n": "The Card Show UK London (October 2027)",
+   "c": "London, UK",
+   "s": "2027-10-02",
+   "e": "2027-10-02",
+   "u": "https://thecardshowuk.co.uk/#london-2027-10-02",
+   "src": "thecardshowuk.co.uk",
+   "v": "Lee Valley VeloPark",
+   "t": 1
+  },
+  {
    "n": "PAX Aus 2027",
    "c": "Melbourne, Australia",
    "s": "2027-10-08",
@@ -1722,6 +2626,37 @@
    "src": "organizer ticket page, venue not yet announced"
   },
   {
+   "n": "Collect-A-Con Chicago 2027 (Oct)",
+   "c": "Rosemont, IL",
+   "s": "2027-10-09",
+   "e": "2027-10-10",
+   "u": "https://collectaconusa.com/chicago-2/",
+   "src": "collectaconusa.com",
+   "v": "Donald E. Stephens Convention Center",
+   "t": 1
+  },
+  {
+   "n": "TreasureCon Harrogate 2027",
+   "c": "Harrogate, UK",
+   "s": "2027-10-09",
+   "e": "2027-10-10",
+   "u": "https://www.treasurecon.com.au/events/#harrogate-2027",
+   "src": "treasurecon.com.au",
+   "v": "Harrogate Convention Centre",
+   "t": 1
+  },
+  {
+   "n": "Pinball Expo 2027",
+   "c": "Schaumburg, IL",
+   "s": "2027-10-13",
+   "e": "2027-10-16",
+   "u": "https://pinballexpo.com/",
+   "src": "pinballexpo.com",
+   "v": "Renaissance Schaumburg Convention Center Hotel, 1551 N Thoreau Dr, Schaumburg, IL 60173",
+   "k": 1,
+   "b": 1
+  },
+  {
    "n": "Cleveland Gaming Classic 2027",
    "c": "Cleveland, OH",
    "s": "2027-10-15",
@@ -1731,6 +2666,16 @@
    "b": 2,
    "v": "Huntington Convention Center of Cleveland, 300 Lakeside Ave E, Cleveland, OH 44113",
    "k": 1
+  },
+  {
+   "n": "Collect-A-Con Dallas 2027 (Oct)",
+   "c": "Dallas, TX",
+   "s": "2027-10-16",
+   "e": "2027-10-17",
+   "u": "https://collectaconusa.com/dallas/",
+   "src": "collectaconusa.com",
+   "v": "Kay Bailey Hutchison Convention Center",
+   "t": 1
   },
   {
    "n": "Newcastle Anime & Gaming Con 2027",
@@ -1766,6 +2711,26 @@
    "src": "fancons.com"
   },
   {
+   "n": "Collect-A-Con San Francisco 2027 (Oct)",
+   "c": "San Mateo, CA",
+   "s": "2027-10-23",
+   "e": "2027-10-24",
+   "u": "https://collectaconusa.com/san-francisco-2/",
+   "src": "collectaconusa.com",
+   "v": "San Mateo County Convention Center",
+   "t": 1
+  },
+  {
+   "n": "TreasureCon Birmingham 2027",
+   "c": "Birmingham, UK",
+   "s": "2027-10-23",
+   "e": "2027-10-24",
+   "u": "https://www.treasurecon.com.au/events/#birmingham-2027",
+   "src": "treasurecon.com.au",
+   "v": "National Exhibition Centre",
+   "t": 1
+  },
+  {
    "n": "Paris Games Week 2027",
    "c": "Paris, France",
    "s": "2027-10-28",
@@ -1790,12 +2755,82 @@
    "src": "fancons.com"
   },
   {
+   "n": "Inside Pitch Raleigh Sports Card & Toy Show (November 2027)",
+   "c": "Raleigh, NC",
+   "s": "2027-11-06",
+   "e": "2027-11-07",
+   "u": "https://www.insidepitchpromo.com/#raleigh-2027-11-06",
+   "src": "insidepitchpromo.com",
+   "v": "Exposition Center, NC State Fairgrounds",
+   "t": 1
+  },
+  {
+   "n": "The Card Show UK Luton (November 2027)",
+   "c": "Luton, UK",
+   "s": "2027-11-07",
+   "e": "2027-11-07",
+   "u": "https://thecardshowuk.co.uk/#luton-2027-11-07",
+   "src": "thecardshowuk.co.uk",
+   "v": "Venue 360",
+   "t": 1
+  },
+  {
+   "n": "Collect-A-Con New Jersey 2027 (Nov)",
+   "c": "Edison, NJ",
+   "s": "2027-11-13",
+   "e": "2027-11-14",
+   "u": "https://collectaconusa.com/new-jersey-2/",
+   "src": "collectaconusa.com",
+   "v": "New Jersey Expo Center",
+   "t": 1
+  },
+  {
+   "n": "Inside Pitch Hickory Sports Card & Toy Show (November 2027)",
+   "c": "Hickory, NC",
+   "s": "2027-11-13",
+   "e": "2027-11-13",
+   "u": "https://www.insidepitchpromo.com/#hickory-2027-11-13",
+   "src": "insidepitchpromo.com",
+   "v": "Hickory Metro Convention Center",
+   "t": 1
+  },
+  {
+   "n": "Collect-A-Con Houston 2027 (Nov)",
+   "c": "Houston, TX",
+   "s": "2027-11-20",
+   "e": "2027-11-21",
+   "u": "https://collectaconusa.com/houston2/",
+   "src": "collectaconusa.com",
+   "v": "George R. Brown Convention Center",
+   "t": 1
+  },
+  {
+   "n": "RetroGamesCon Sinsheim 2027",
+   "c": "Sinsheim, Germany",
+   "s": "2027-11-20",
+   "e": "2027-11-20",
+   "u": "https://www.messen.de/de/22125/sinsheim/retrogamescon-sinsheim/info",
+   "src": "messen.de",
+   "v": "Dr.-Sieber-Halle, Friedrichstr. 17, 74889 Sinsheim",
+   "k": 1
+  },
+  {
    "n": "Brighton Anime & Gaming Con 2027",
    "c": "Brighton, UK",
    "s": "2027-11-27",
    "e": "2027-11-28",
    "u": "https://fancons.com/events/info/29239/brighton-anime-and-gaming-con-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "CardMadness Düsseldorf 2027",
+   "c": "Düsseldorf, Germany",
+   "s": "2027-12-11",
+   "e": "2027-12-12",
+   "u": "https://cardmadness.eu/duesseldorf-2027/",
+   "src": "cardmadness.eu",
+   "v": "Messe Düsseldorf, Hall 8b",
+   "t": 1
   }
  ]
 }
