@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "source": "fancons.com, conventiongrid.com and organizer sites and official announcements, gamescom.global, latam.gamescom.global, comicconafrica.co.za and organizer pages, pocketgamer.biz, reverbinc.com, thepopverse.com, eventbrite.co.uk (Replay Events), aus.paxsite.com, parisgamesweek.com, indyclassic.org, messen.de listings, eventeny.com, Steamworks, gamesdonequick.com, serebii.net, cardpulse.club, treasurehunter.show, gematsu.com, texaspinball.com, collectaconusa.com, insidepitchpromo.com, thecardshowuk.co.uk, treasurecon.com.au, replayevents.com, pokekon.com organizer and ticketing pages, other organizer sites",
  "events": [
   {
@@ -166,17 +166,6 @@
    "src": "pocketgamer.biz"
   },
   {
-   "n": "Day of the Devs: The Game Awards 2026 Edition",
-   "c": "Online",
-   "s": "2026-12-09",
-   "e": "2026-12-09",
-   "u": "https://www.dayofthedevs.org/showcases/day-of-the-devs-the-game-awards-digital-showcase-2026",
-   "src": "official announcement",
-   "o": 1,
-   "at": "2026-12-09T18:00:00Z",
-   "w": "https://www.youtube.com/watch?v=UdP8xazmBFw"
-  },
-  {
    "n": "The Game Awards 2026",
    "c": "Online · Peacock Theater, Los Angeles",
    "s": "2026-12-10",
@@ -317,6 +306,17 @@
    "e": "2027-01-10",
    "u": "https://fancons.com/events/info/28357/anime-los-angeles-2027",
    "src": "fancons.com"
+  },
+  {
+   "n": "Metroid Ravenous Direct",
+   "c": "Online",
+   "s": "2027-01-07",
+   "e": "2027-01-07",
+   "u": "https://x.com/NintendoAmerica/status/2132838085872218618",
+   "src": "official Nintendo announcement (via invenglobal.com)",
+   "o": 1,
+   "at": "2027-01-07T14:00:00Z",
+   "f": 1
   },
   {
    "n": "Super MAGFest",
